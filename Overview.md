@@ -16,6 +16,19 @@ yarn install
 ```
 to automatically install all the dependencies of **Neon2**.
 
+### Updating the Verovio Toolkit
+
+**Unless you're developing Neon2 you shouldn't have to do this.**
+
+But we do include a handy `update-verovio` bash script that will either checkout the latest development commit
+from [our Verovio repository](https://github.com/DDMAL/verovio), build a new `verovio-toolkit.js`, and copy it
+to the right folder for **Neon2**. It also supports using a local download of Verovio's source.
+
+By default it will checkout the latest commit into a folder called `verovio-build` and install the toolkit.
+More information is available by running `./update-verovio -h` or `./update-verovio --help`.
+
+Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com) in your `PATH`.
+
 ### Running Neon2
 
 By default **Neon2** runs on port `9000`. To change this simply edit `server.js`. Then run
