@@ -31,11 +31,11 @@ Make sure you have a recent version of [Emscripten](https://github.com/kripken/e
 
 ### Running Neon2
 
-By default **Neon2** runs on port `9000`. To change this simply edit `server.js`. Then run
+By default **Neon2** runs on port `8080`. To change this simply edit `server.js`. Then run
 ```
 yarn start
 ```
-and access **Neon2** at [`http://localhost:9000`](http://localhost:9000) or the port number set in `server.js`.
+and access **Neon2** at [`http://localhost:8080`](http://localhost:8080) or the port number set in `server.js`.
 
 ## Basic Usage
 
