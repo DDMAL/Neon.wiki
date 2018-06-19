@@ -50,6 +50,16 @@ Here is a brief overview of how to get started using **Neon2**.
     * As of now, only PNG files are supported for the source image.
     * **Neon2** is tested using MEI 4, and may not work for previous standards or non-standard MEI files.
 
+#### A note on facsimiles
+
+**Neon2** supports MEI files with facsimiles. When using facsimiles, make sure the following requirements are met:
+
+* All staves, clefs, neumes, custos, etc. should have an associated `zone`. This `zone` should be referenced using the `facs` attribute on these elements.
+* The `surface` should contain a bounding box for the source image, in pixels. This should correspond to the image uploaded with the MEI.
+
+It's fine to upload MEI files without a facsimile, but then it will likely not line up with the source image. An MEI uploaded with a facsimile that
+doesn't meet these requirements may not appear correctly or at all.
+
 ### The Score Viewer
 
 * Once an uploaded MEI score is selected, the viewer will open.
