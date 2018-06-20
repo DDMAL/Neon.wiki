@@ -29,6 +29,14 @@ More information is available by running `./update-verovio -h` or `./update-vero
 
 Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com) in your `PATH`.
 
+### Building Neon2
+
+**Neon2** uses webpack, so it's necessary to build before starting the server. To do this, run
+```
+yarn build
+```
+and if it finishes successfully you're ready to run **Neon2**!
+
 ### Running Neon2
 
 By default **Neon2** runs on port `8080`. To change this simply edit `server.js`. Then run
