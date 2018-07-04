@@ -29,6 +29,9 @@ More information is available by running `./update-verovio -h` or `./update-vero
 
 Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com) in your `PATH`.
 
+To do this manually, copy the contents of `emscripten/npm-dev` in the Verovio repository to `src/verovio-dev` in **Neon2** after building Verovio.
+Then run `yarn upgrade verovio-dev` to use the newly built version.
+
 ### Building Neon2
 
 **Neon2** uses webpack, so it's necessary to build before starting the server. To do this, run
