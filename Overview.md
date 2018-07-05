@@ -81,3 +81,11 @@ doesn't meet these requirements may not appear correctly or at all.
     * Sliders to control the zoom and opacities of the MEI and its source are present.
     * To reset the zoom or opacities, click the labelled buttons to the left of the sliders.
     * Note that the zoom button will also reset any panning done in the view box.
+
+### Edit Mode
+
+* Clicking on the "Edit Mode" button in the upper left corner of the screen adds extra panes to the control panel.
+* This also enables editor actions like dragging and insertion, which update the state of the MEI within verovio.
+    * To learn more about how Neon sends these actions to verovio, see [[our guide.|Toolkit Actions]].
+* Edit Mode is under active development. Features that are not present in the `master` branch or latest release
+*should not be considered stable*.
