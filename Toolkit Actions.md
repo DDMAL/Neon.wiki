@@ -49,6 +49,7 @@ Here is what the parameters mean:
 * "uly": The absolute y-posiiton of the element to be isnerted, in SVG units. This will be the **u**pper **l**eft **y** position of the glyph.
     * Note that here "ulx" and "uly" define a point *in the SVG coordinate system*. That is, the upper left corner of the SVG is the origin.
 * "attributes": An optional parameter containing a set of key-value pairs to define attributes of the new element. Not all attributes are supported, and for some element types insertion may fail if a required attribute is unspecified.
-    * For "nc" (neume component) and "custos", no attributes are currently supported.
+    * For "nc" (neume component), an inclinatum can be added with the key-value pair "diagonalright" and "u" and a virga can be added with the key-value pair "name" and "inclinatum".
+    * For "custos", no attributes are currently supported.
     * For "clef", the key "shape" must be specified with the shape of the clef to add. Accepted values are "C" and "F".
     If shape is not given, clef insertion will fail.
