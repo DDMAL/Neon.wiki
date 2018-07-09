@@ -53,3 +53,20 @@ Here is what the parameters mean:
     * For "custos", no attributes are currently supported.
     * For "clef", the key "shape" must be specified with the shape of the clef to add. Accepted values are "C" and "F".
     If shape is not given, clef insertion will fail.
+
+### Remove
+
+A remove JSON action is formatted as follows:
+```json
+{
+    "action": "remove",
+    "param": {
+        "elementId": "m-1234-5678"
+    }
+}
+```
+All this requires is the ID of the element to remove. Then it will simply delete it from Verovio (or fail if no such element exists or is able to be deleted).
+
+## Edit Info
+
+Verovio also has a function under the editor toolkit called `EditInfo`. This gives us access to more information about the action performed than whether or not it succeeded. As of now, this only provides any information for the `insert` action, where it contains the ID of the new element. This makes it easier to locate the new element, especially when Neon is being used in a headless environment.
