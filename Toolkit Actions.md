@@ -70,3 +70,33 @@ All this requires is the ID of the element to remove. Then it will simply delete
 ## Edit Info
 
 Verovio also has a function under the editor toolkit called `EditInfo`. This gives us access to more information about the action performed than whether or not it succeeded. As of now, this only provides any information for the `insert` action, where it contains the ID of the new element. This makes it easier to locate the new element, especially when Neon is being used in a headless environment.
+
+## Chain Action
+The chain action is actually a way of sending multiple other actions to Verovio in a single call. It returns true if *every* action is run successfully, and false otherwise. The `EditInfo` result is a JSON array of the results of the actions in order. An arbitrary number of actions can be chained. Attempting to put a chain action within a chain may have unexpected behavior.
+
+```json
+{
+    "action": "chain",
+    "param": [
+        {
+            "action": "remove",
+            "param": {
+                "elementId": "m-1234-5678"
+            }
+        },
+        {
+            "action": "insert",
+            "param": {
+                "elementType": "type",
+                "staffId": "ID or auto",
+                "ulx": "1234",
+                "uly": "1234",
+                "attributes": {
+                    "key": "value"
+                }
+            }
+        }
+    ]
+}
+```
+Note that unlike regular actions, the `param` key of a chain action is actually an array and not an object.
