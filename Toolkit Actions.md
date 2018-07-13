@@ -67,6 +67,25 @@ A remove JSON action is formatted as follows:
 ```
 All this requires is the ID of the element to remove. Then it will simply delete it from Verovio (or fail if no such element exists or is able to be deleted).
 
+### Set
+
+A set JSON action is formatted as follows:
+```json
+{
+    "action": "set",
+    "param": {
+        "elementId": "m-1234-5678",
+        "attrType": "xmlAttribute",
+        "attrValue": "xmlValue"
+    }
+}
+```
+Here is what the parameters mean:
+
+* "elementId": The unique ID of the element being dragged, corresponding to the `xml:id` in the MEI file and the `id` attribute of the `<g>` tag in the rendered SVG.
+* "attrType": The valid attribute name for this element as it would appear in a valid MEI file.
+* "attrValue": The value of this attribute as a string.
+
 ## Edit Info
 
 Verovio also has a function under the editor toolkit called `EditInfo`. This gives us access to more information about the action performed than whether or not it succeeded. As of now, this only provides any information for the `insert` action, where it contains the ID of the new element. This makes it easier to locate the new element, especially when Neon is being used in a headless environment.
