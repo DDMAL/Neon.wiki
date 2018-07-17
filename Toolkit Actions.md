@@ -35,6 +35,8 @@ An insert JSON action is formatted as follows:
         "staffId": "ID or auto",
         "ulx": "1234",
         "uly": "1234",
+        "lrx": "1234",
+        "lry": "1234",
         "attributes": {
             "key": "value"
         }
@@ -43,15 +45,19 @@ An insert JSON action is formatted as follows:
 ```
 Here is what the parameters mean:
 
-* "elementType": The type of element to insert. This is either "nc" (neume component), "clef", or "custos".
+* "elementType": The type of element to insert. This is either "nc" (neume component), "clef", "staff", or "custos".
 * "staffId": The `xml:id` or ID of the `<g>` tag of the staff to place this new element on. If set to "auto", then Verovio will find the closest staff to the point where the element is to be inserted.
+If another staff is being inserted, then this is the staff whose attributes (number of lines, notation type, etc.) will be used as a base for the new staff.
 * "ulx": The absolute x-position of the element to be inserted, in SVG units. This will be the **u**pper **l**eft **x** position of the glyph.
 * "uly": The absolute y-posiiton of the element to be isnerted, in SVG units. This will be the **u**pper **l**eft **y** position of the glyph.
+* "lrx": The lower right x-position of the element to be inserted. *Only for staff insertion*.
+* "lry": The lower right y-position of the element to be inserted. *Only for staff insertion*.
     * Note that here "ulx" and "uly" define a point *in the SVG coordinate system*. That is, the upper left corner of the SVG is the origin.
 * "attributes": An optional parameter containing a set of key-value pairs to define attributes of the new element. Not all attributes are supported, and for some element types insertion may fail if a required attribute is unspecified.
     * For "nc" (neume component), an inclinatum can be added with the key-value pair "diagonalright" and "u" and a virga can be added with the key-value pair "name" and "inclinatum".
     * For "custos", no attributes are currently supported.
     * For "clef", the key "shape" must be specified with the shape of the clef to add. Accepted values are "C" and "F".
+    * For "staff", no attributes are currently supported.
     If shape is not given, clef insertion will fail.
 
 ### Remove
