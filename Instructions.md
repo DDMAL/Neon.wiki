@@ -1,0 +1,67 @@
+# Viewer Mode
+
+Neon2 starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`> v2.x.x`).
+The left screen is a panel containing the rendered MEI file on top of the provided background image. The right of the screen is a control panel, with various options.
+
+## View Panel
+
+The view panel has some interactive features in viewer mode.
+
+* **Info Box** Clicking on (in v2) or mousing over (in development) a neume, custos, or clef will open an info box below the control panel.
+    * This will show the shape and line number for clefs, the pitch for custos, and the shape (if known) and pitches of components for neumes.
+* **Panning** Holding shift, clicking, and dragging the view panel will cause the background image and MEI rendering to pan.
+
+## Control Panel
+
+* **Zoom** The zoom slider allows the user to scale the image between 25% and 400% its original size.
+The zoom button will reset the scale to 100% and snap the image to center (resetting pan).
+* **Opacity** The opacity sliders control the opacity of the background image and rendered MEI, going between 0% and 100% opacity. The opacity buttons will reset opacity to 100%.
+    * The "Neume Opacity" button and slider control the opacity of the rendered MEI.
+    * The "Image Opacity" button and slider control the opacity of the background image.
+* **Display Text** When checked, lyrics from the MEI file will be rendered, if available.
+* **Highlight Staves** When checked, each system and its musical elements as defined in the MEI file will be highlighted in different colors.
+    * This is useful in verifying that each element is logically part of the correct system. It also looks pretty.
+
+# Edit Mode
+
+Clicking the `Edit Mode` button in supported versions of Neon2 enables editor functionality and adds the insert and edit panels to the right side of the screen below the control panel. The button will also be replaced by a `File` tab allowing the user to download the MEI, download the background image, or revert the MEI to the original uploaded file.
+
+## Insert Panel
+
+The insert panel contains controls to select what elements to insert into the MEI. In insert mode, the cursor over the view panel will appear to be crosshairs instead of a regular pointer. The elements to insert are grouped into tabs:
+
+* Neume
+    * Allows insertion of a punctum, virga, inclinatum, quilisma, or custos. Currently only punctum, virga, inclinatum, and custos is supported.
+    * A single click where the upper left corner of the glyph will be will insert it. It will snap to the closest line of the closest staff.
+* Groupings
+    * Allows for quick insertion of various grouped neumes.
+    * Currently unsupported.
+* Clef
+    * Allows insertion of a C or F clef.
+    * A single click on the line will insert the clef on that line.
+* System
+    * Allows insertion of a new system in order (by left-to-right and top-to-bottom).
+    * Insert action requires two clicks: first is the upper left corner of the system and second is the lower right corner of the system.
+* Division
+    * Allows insertion of a small, minor, major, or final division in that order. Currently unsupported.
+
+Every type of insert action *except system* will stay in insert mode. This can be cancelled by pressing the escape button on the keyboard. System insertion will exit insert mode once completed.
+
+## Edit Panel
+
+The edit panel contains buttons to control what to select by, along with various buttons for different generic editor actions. Selection can be done by clicking directly on a glyph or by drag-selecting.
+
+* Select By Buttons
+    * Neume selection will automatically select all the components of a neume if one is selected. For other elements, like clefs and custos, selection will continue as normal.
+    * Neume component selection will allow selection by the component of a neume. For other elements, selection will continue as normal.
+    * Staff selection will automatically select the *entire staff* and every element attached to it. This allows for dragging a staff. Individual elements cannot be selected.
+    * Selection can be ended by clicking on a blank area of the page or pressing the escape button.
+* Undo will undo the last editor action. This means dragging, inserting, deleting, and other actions. Changes in the display are not handled by this.
+* Redo undoes the undo. The redo stack is cleared when a new action is performed.
+* Save changes manually writes the file.
+* Delete will remove any selected elements from the rendering of the MEI and the MEI itself.
+
+### Context Options
+
+A new bar appears on the edit panel when a neume or neume component is selected. For neumes, grouping options appears allowing the user to select how the neume components should be grouped. There is also an ungroup button that would split each component into separate neumes.
+For neume components, a dropdown will appear to change the head shape of the component. Available options are punctum, inclinatum, and virga.

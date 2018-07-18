@@ -1,6 +1,7 @@
 # Welcome to the Neon2 wiki!
 
 Go [[here|Overview#Setup]] to see instructions on installing and running Neon2 on your local system.
+You may also be interested in [[how to use Neon2|Instructions]].
 
 Curious about the name? [[An explanation is here|Naming Convention]].
 
