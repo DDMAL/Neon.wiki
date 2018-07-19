@@ -65,3 +65,5 @@ The edit panel contains buttons to control what to select by, along with various
 
 A new bar appears on the edit panel when a neume or neume component is selected. For neumes, grouping options appears allowing the user to select how the neume components should be grouped. There is also an ungroup button that would split each component into separate neumes.
 For neume components, a dropdown will appear to change the head shape of the component. Available options are punctum, inclinatum, and virga.
+
+For staves, this provides a "merge" option that will merge multiple staves into a single staff. The elements will all remain. The new staff will have its y positions averaged from all the component staves, with the x positions being the extrema of the component staves. This works best for staves that are already close together, though you can merge a staff on the top with one on the bottom.

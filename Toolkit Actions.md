@@ -92,6 +92,23 @@ Here is what the parameters mean:
 * "attrType": The valid attribute name for this element as it would appear in a valid MEI file.
 * "attrValue": The value of this attribute as a string.
 
+### Merge Systems
+
+A merge system JSON action moves each element of the staves whose IDs are given to the first based on page order.
+```json
+{
+    "action": "merge",
+    "param": {
+        "elementIds": [
+            "staffId1",
+            "staffId2",
+            "staffId3"
+        ]
+    }
+}
+```
+The element IDs are the unique element ID of **staves**. Putting an ID that is not from a staff element will cause the merge to fail. The order of these IDs does not matter. The ID of the staff that inherits the other staff elements will be returned in the Edit Info.
+
 ## Edit Info
 
 Verovio also has a function under the editor toolkit called `EditInfo`. This gives us access to more information about the action performed than whether or not it succeeded. As of now, this only provides any information for the `insert` action, where it contains the ID of the new element. This makes it easier to locate the new element, especially when Neon is being used in a headless environment.
