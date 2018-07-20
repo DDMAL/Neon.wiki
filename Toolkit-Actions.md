@@ -73,6 +73,40 @@ A remove JSON action is formatted as follows:
 ```
 All this requires is the ID of the element to remove. Then it will simply delete it from Verovio (or fail if no such element exists or is able to be deleted).
 
+### Group
+Group allows you to group neume components into neumes and neumes into syllables and is formatted as follows:
+
+```json
+{
+    "action":"group",
+    "param": {
+        "groupType": "neume or nc",
+        "elementsIds": "Ids"
+    }
+}
+```
+Here is what the parameters mean:
+
+*"groupType": "neume" or "nc". A string that specifies if we are grouping neumes or neume components.
+* "elementIds": A string array of the unique ids of the elements to be grouped together.
+
+### Ungroup 
+Ungroup allows you to to ungroup a syllable with several neume children into several syllables, each with a single neume child. Similarly, you can ungroup a neume with several neume component children into a several neumes, each with a single neume component child. It is formatted as follows:
+
+```json
+{
+    "action":"ungroup",
+    "param": {
+        "groupType": "neume or nc",
+        "elementsIds": "Ids"
+    }
+}
+```
+Here is what the parameters mean:
+
+*"groupType": "neume" or "nc". A string that specifies if we are creating individual neumes (from syllables) or individual neume components (from neumes).
+* "elementIds": A string array of the unique ids of the elements to be ungrouped.
+     
 ### Set
 
 A set JSON action is formatted as follows:
