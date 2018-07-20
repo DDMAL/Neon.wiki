@@ -87,7 +87,7 @@ Group allows you to group neume components into neumes and neumes into syllables
 ```
 Here is what the parameters mean:
 
-*"groupType": "neume" or "nc". A string that specifies if we are grouping neumes or neume components.
+* "groupType": "neume" or "nc". A string that specifies if we are grouping neumes or neume components.
 * "elementIds": A string array of the unique ids of the elements to be grouped together.
 
 ### Ungroup 
@@ -104,7 +104,7 @@ Ungroup allows you to to ungroup a syllable with several neume children into sev
 ```
 Here is what the parameters mean:
 
-*"groupType": "neume" or "nc". A string that specifies if we are creating individual neumes (from syllables) or individual neume components (from neumes).
+* "groupType": "neume" or "nc". A string that specifies if we are creating individual neumes (from syllables) or individual neume components (from neumes).
 * "elementIds": A string array of the unique ids of the elements to be ungrouped.
      
 ### Set
