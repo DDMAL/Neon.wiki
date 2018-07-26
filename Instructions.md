@@ -18,7 +18,7 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
 * **Opacity** The opacity sliders control the opacity of the background image and rendered MEI, going between 0% and 100% opacity. The opacity buttons will reset opacity to 100%.
     * The "Neume Opacity" button and slider control the opacity of the rendered MEI.
     * The "Image Opacity" button and slider control the opacity of the background image.
-* **Display Text** When checked, lyrics from the MEI file will be rendered, if available.
+* **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it.
 * **Highlight Staves** When checked, each system and its musical elements as defined in the MEI file will be highlighted in different colors.
     * This is useful in verifying that each element is logically part of the correct system. It also looks pretty.
 
