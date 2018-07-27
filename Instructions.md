@@ -18,9 +18,10 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
 * **Opacity** The opacity sliders control the opacity of the background image and rendered MEI, going between 0% and 100% opacity. The opacity buttons will reset opacity to 100%.
     * The "Neume Opacity" button and slider control the opacity of the rendered MEI.
     * The "Image Opacity" button and slider control the opacity of the background image.
-* **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it.
-* **Highlight Staves** When checked, each system and its musical elements as defined in the MEI file will be highlighted in different colors.
-    * This is useful in verifying that each element is logically part of the correct system. It also looks pretty.
+* **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it after entering edit mode. Mouse over it to highlight the syllable it belongs to in the MEI.
+    * The lyrics are rendered at the bottom of the control panel. If no text is present, it will not be shown in viewer mode. In edit mode, syllables with no text and represented as a '&#x25CA;'.
+* **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
+    * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
 
 # Edit Mode
 
@@ -31,19 +32,16 @@ Clicking the `Edit Mode` button in supported versions of Neon2 enables editor fu
 The insert panel contains controls to select what elements to insert into the MEI. In insert mode, the cursor over the view panel will appear to be crosshairs instead of a regular pointer. The elements to insert are grouped into tabs:
 
 * Neume
-    * Allows insertion of a punctum, virga, inclinatum, quilisma, or custos. Currently only punctum, virga, inclinatum, and custos is supported.
-    * A single click where the upper left corner of the glyph will be will insert it. It will snap to the closest line of the closest staff.
+    * Allows insertion of a punctum, virga, inclinatum, or custos.
+    * A single click on the point where the *center* of that element will be triggers the insert. Neon will try to snap an inserted element to the closest pitch.
 * Groupings
     * Allows for quick insertion of various grouped neumes.
-    * Currently unsupported.
 * Clef
     * Allows insertion of a C or F clef.
     * A single click on the line will insert the clef on that line.
 * System
     * Allows insertion of a new system in order (by left-to-right and top-to-bottom).
     * Insert action requires two clicks: first is the upper left corner of the system and second is the lower right corner of the system.
-* Division
-    * Allows insertion of a small, minor, major, or final division in that order. Currently unsupported.
 
 Every type of insert action *except system* will stay in insert mode. This can be cancelled by pressing the escape button on the keyboard. System insertion will exit insert mode once completed.
 
@@ -52,6 +50,7 @@ Every type of insert action *except system* will stay in insert mode. This can b
 The edit panel contains buttons to control what to select by, along with various buttons for different generic editor actions. Selection can be done by clicking directly on a glyph or by drag-selecting.
 
 * Select By Buttons
+    * Syllable selection will automatically select all the neumes in a syllable if one is clicked or contained in a drag-select.
     * Neume selection will automatically select all the components of a neume if one is selected. For other elements, like clefs and custos, selection will continue as normal.
     * Neume component selection will allow selection by the component of a neume. For other elements, selection will continue as normal.
     * Staff selection will automatically select the *entire staff* and every element attached to it. This allows for dragging a staff. Individual elements cannot be selected.
@@ -66,4 +65,10 @@ The edit panel contains buttons to control what to select by, along with various
 A new bar appears on the edit panel when a neume or neume component is selected. For neumes, grouping options appears allowing the user to select how the neume components should be grouped. There is also an ungroup button that would split each component into separate neumes.
 For neume components, a dropdown will appear to change the head shape of the component. Available options are punctum, inclinatum, and virga.
 
+If two neume components are selected, an option to toggle if they form a ligature appears.
+
 For staves, this provides a "merge" option that will merge multiple staves into a single staff. The elements will all remain. The new staff will have its y positions averaged from all the component staves, with the x positions being the extrema of the component staves. This works best for staves that are already close together, though you can merge a staff on the top with one on the bottom.
+
+### Grouping
+
+Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
