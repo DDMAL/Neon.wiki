@@ -7,7 +7,7 @@ The left screen is a panel containing the rendered MEI file on top of the provid
 
 The view panel has some interactive features in viewer mode.
 
-* **Info Box** Clicking on (in v2) or mousing over (in development) a neume, custos, or clef will open an info box below the control panel.
+* **Info Box** Mousing over a neume, custos, or clef will open an info box below the control panel.
     * This will show the shape and line number for clefs, the pitch for custos, and the shape (if known) and pitches of components for neumes.
 * **Panning** Holding shift, clicking, and dragging the view panel will cause the background image and MEI rendering to pan.
 
@@ -19,7 +19,7 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
     * The "Neume Opacity" button and slider control the opacity of the rendered MEI.
     * The "Image Opacity" button and slider control the opacity of the background image.
 * **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it after entering edit mode. Mouse over it to highlight the syllable it belongs to in the MEI.
-    * The lyrics are rendered at the bottom of the control panel. If no text is present, it will not be shown in viewer mode. In edit mode, syllables with no text and represented as a '&#x25CA;'.
+    * The lyrics are rendered at the bottom of the control panel. If no text is present, it will not be shown in viewer mode. In edit mode, syllables with no text are represented as a '&#x25CA;'.
 * **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
     * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
 
