@@ -72,3 +72,9 @@ For staves, this provides a "merge" option that will merge multiple staves into 
 ### Grouping
 
 Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
+
+## Actions
+
+* **Save** Save the file stored on the server.
+* **Revert** Revert to the originally uploaded file, discarding any changes *even if these changes have been saved on the server*. The page will automatically refresh.
+* **Autosave** There is no button for this, but on every editor action (excluding undo and redo) an autosave file will be generated. In the standalone version of Neon, reloading when there is an autosave newer than the regular save creates an option to restore the autosave in case something happened and work may be lost. In the Rodan version, autosave is reloaded automatically since there is no difference between the regular save and autosave.
