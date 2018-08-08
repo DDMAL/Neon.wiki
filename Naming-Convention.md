@@ -6,5 +6,5 @@ Neon3 will build on Neon2 and have editing capabilities through Verovio.
 
 ### Where can I see Neon3?
 
-Neon3 is not yet released, but as of June 2018 some development is in the [`develop-neon-3`](https://github.com/DDMAL/Neon2/tree/develop-neon-3) branch of Neon2.
+Neon3 is not yet released, but as of June 2018 some development is in the [`develop`](https://github.com/DDMAL/Neon2/tree/develop) branch of Neon2.
 It should **not** be used for production until it is formally released.
