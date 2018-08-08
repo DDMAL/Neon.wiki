@@ -76,7 +76,6 @@ A new bar appears on the edit panel when certain elements are selected:
     * When selecting a single neume component, the option to change the head shape of the neume is given.
 * Staves
     * When selecting two staves on the same line, the option to merge them into a single staff is given.
-    * When selecting a single neume, the option to ungroup each neume component within the neume into their own neume is given as well as the option to change the neume grouping.
 
 ### Grouping
 
