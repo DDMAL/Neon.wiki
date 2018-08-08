@@ -62,12 +62,21 @@ The edit panel contains buttons to control what to select by, along with various
 
 ### Context Options
 
-A new bar appears on the edit panel when a neume or neume component is selected. For neumes, grouping options appears allowing the user to select how the neume components should be grouped. There is also an ungroup button that would split each component into separate neumes.
-For neume components, a dropdown will appear to change the head shape of the component. Available options are punctum, inclinatum, and virga.
-
-If two neume components are selected, an option to toggle if they form a ligature appears.
-
-For staves, this provides a "merge" option that will merge multiple staves into a single staff. The elements will all remain. The new staff will have its y positions averaged from all the component staves, with the x positions being the extrema of the component staves. This works best for staves that are already close together, though you can merge a staff on the top with one on the bottom.
+A new bar appears on the edit panel when certain elements are selected:
+* Syllables
+    * When selecting two or more syllables, the option to merge them into a single syllable is given.
+    * When selecting a single syllable, the option to ungroup each neume within the syllable into their own syllable is given.
+* Neumes
+    * When selecting two or more neumes, the option group them into a single syllable is given.
+    * When selecting a single neume, the option to ungroup each neume component within the neume into their own neume is given as well as the option to change the neume grouping.
+* Neume Components
+    * When selecting two or more neume components, the option group them into a single neume is given.
+    * When selecting exactly two descending neumes within the same neume, the option to toggle them into a ligature is given.
+    * When selecting a single ligature, the option to toggle the ligature is given.
+    * When selecting a single neume component, the option to change the head shape of the neume is given.
+* Staves
+    * When selecting two staves on the same line, the option to merge them into a single staff is given.
+    * When selecting a single neume, the option to ungroup each neume component within the neume into their own neume is given as well as the option to change the neume grouping.
 
 ### Grouping
 
