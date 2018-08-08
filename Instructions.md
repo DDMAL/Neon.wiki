@@ -67,10 +67,10 @@ A new bar appears on the edit panel when certain elements are selected:
     * When selecting two or more syllables, the option to merge them into a single syllable is given.
     * When selecting a single syllable, the option to ungroup each neume within the syllable into their own syllable is given.
 * Neumes
-    * When selecting two or more neumes, the option group them into a single syllable is given.
+    * When selecting two or more neumes, the option to group them into a single syllable is given.
     * When selecting a single neume, the option to ungroup each neume component within the neume into their own neume is given as well as the option to change the neume grouping.
 * Neume Components
-    * When selecting two or more neume components, the option group them into a single neume is given.
+    * When selecting two or more neume components, the option to group them into a single neume is given.
     * When selecting exactly two descending neumes within the same neume, the option to toggle them into a ligature is given.
     * When selecting a single ligature, the option to toggle the ligature is given.
     * When selecting a single neume component, the option to change the head shape of the neume is given.
