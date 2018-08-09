@@ -9,7 +9,7 @@ The view panel has some interactive features in viewer mode.
 
 * **Info Box** Mousing over a neume, custos, or clef will open an info box below the control panel.
     * This will show the shape and line number for clefs, the pitch for custos, and the shape (if known) and pitches of components for neumes.
-* **Panning** Holding shift, clicking, and dragging the view panel will cause the background image and MEI rendering to pan.
+* **Panning** Holding shift, clicking, and dragging the view panel will cause the background image and MEI rendering to pan. If using a touch screen, dragging with two fingers also triggers panning.
 
 ## Control Panel
 
