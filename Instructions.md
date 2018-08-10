@@ -50,9 +50,9 @@ Every type of insert action *except system* will stay in insert mode. This can b
 The edit panel contains buttons to control what to select by, along with various buttons for different generic editor actions. Selection can be done by clicking directly on a glyph or by drag-selecting.
 
 * Select By Buttons
-    * Syllable selection will automatically select all the neumes in a syllable if one is clicked or contained in a drag-select.
-    * Neume selection will automatically select all the components of a neume if one is selected. For other elements, like clefs and custos, selection will continue as normal.
-    * Neume component selection will allow selection by the component of a neume. For other elements, selection will continue as normal.
+    * Syllable selection will automatically select all the neumes in a syllable if one is clicked or contained in a drag-select. Clefs and custos can also be selected as if they were syllables.
+    * Neume selection will automatically select all the components of a neume if one is selected. Clefs and custos can also be selected as if they were neumes.
+    * Neume component selection will allow selection by the component of a neume. Clefs and custos can also be selected as if they were neume components.
     * Staff selection will automatically select the *entire staff* and every element attached to it. This allows for dragging a staff. Individual elements cannot be selected.
     * Selection can be ended by clicking on a blank area of the page or pressing the escape button.
 * Undo will undo the last editor action. This means dragging, inserting, deleting, and other actions. Changes in the display are not handled by this.
