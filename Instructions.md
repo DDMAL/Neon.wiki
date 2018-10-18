@@ -20,6 +20,7 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
     * The "Image Opacity" button and slider control the opacity of the background image.
 * **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it after entering edit mode. Mouse over it to highlight the syllable it belongs to in the MEI.
     * The lyrics are rendered at the bottom of the control panel. If no text is present, it will not be shown in viewer mode. In edit mode, syllables with no text are represented as a '&#x25CA;'.
+* **Display Info** When checked, the Info Box will be visible below any panels.
 * **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
     * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
 
@@ -82,6 +83,10 @@ A new bar appears on the edit panel when certain elements are selected:
 ### Grouping
 
 Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
+
+## Notifications
+
+Notifications may sometimes appear in the upper left corner of the screen. They will give the user information on if the user is in insert mode or regular edit mode. It will also notify the user about the results of actions performed (see below). Notifications will disappear after 5 seconds or immediately if clicked by the user.
 
 ## Actions
 
