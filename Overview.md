@@ -27,10 +27,16 @@ to the right folder for **Neon2**. It also supports using a local download of Ve
 By default it will checkout the latest commit into a folder called `verovio-build` and install the toolkit.
 More information is available by running `./update-verovio -h` or `./update-verovio --help`.
 
-Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com) in your `PATH`.
-
-To do this manually, copy the contents of `emscripten/npm-dev` in the Verovio repository to `src/verovio-dev` in **Neon2** after building Verovio.
-Then run `yarn upgrade verovio-dev` to use the newly built version.
+Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com).
+Clone from [our Verovio repository](https://github.com/DDMAL/verovio) by running
+```
+git clone https://github.com/DDMAL/verovio
+```
+then build using the following commands:
+```
+cd verovio/emscripten
+./buildToolkit -x "Gootville,Leipzig,Petaluma" -DHPX
+```
 
 ### Building Neon2
 

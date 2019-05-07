@@ -1,6 +1,6 @@
 # Viewer Mode
 
-Neon2 starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`> v2.x.x`).
+Neon2 starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`>= v3.x.x`).
 The left screen is a panel containing the rendered MEI file on top of the provided background image. The right of the screen is a control panel, with various options.
 
 ## View Panel
@@ -13,6 +13,8 @@ The view panel has some interactive features in viewer mode.
 
 ## Control Panel
 
+In viewer mode, the control panel solely contains a display panel with the following options:
+
 * **Zoom** The zoom slider allows the user to scale the image between 25% and 400% its original size.
 The zoom button will reset the scale to 100% and snap the image to center (resetting pan).
 * **Opacity** The opacity sliders control the opacity of the background image and rendered MEI, going between 0% and 100% opacity. The opacity buttons will reset opacity to 100%.
@@ -23,10 +25,11 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
 * **Display Info** When checked, the Info Box will be visible below any panels.
 * **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
     * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
+* **MEI Validation** In some versions, a version of [xml.js](https://github.com/DDMAL/xml.js/tree/relax-ng-support) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 # Edit Mode
 
-Clicking the `Edit Mode` button in supported versions of Neon2 enables editor functionality and adds the insert and edit panels to the right side of the screen below the control panel. The button will also be replaced by a `File` tab allowing the user to download the MEI, download the background image, or revert the MEI to the original uploaded file.
+Clicking the `Edit Mode` button in supported versions of Neon2 enables editor functionality and adds the insert and edit panels to the right side of the screen below the display panel. The button will also be replaced by a `File` tab allowing the user to save the MEI, download the MEI, download the background image, or revert the MEI to the original uploaded file.
 
 ## Insert Panel
 
@@ -44,7 +47,7 @@ The insert panel contains controls to select what elements to insert into the ME
     * Allows insertion of a new system in order (by left-to-right and top-to-bottom).
     * Insert action requires two clicks: first is the upper left corner of the system and second is the lower right corner of the system.
 
-Every type of insert action *except system* will stay in insert mode. This can be cancelled by pressing the escape button on the keyboard. System insertion will exit insert mode once completed.
+Every type of insert action *except system* will stay in insert mode. This can be cancelled by pressing the escape button on the keyboard or clicking *outside* of the view panel. System insertion will exit insert mode once completed.
 
 ## Edit Panel
 
@@ -82,7 +85,7 @@ A new bar appears on the edit panel when certain elements are selected:
 
 ### Grouping
 
-Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
+Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Note that grouping will only be presented as an option if the second level up of the selected elements is the same (e.g. the selected neume components are in the same syllable). Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
 
 ## Notifications
 
