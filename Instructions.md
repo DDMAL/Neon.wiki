@@ -25,7 +25,7 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
 * **Display Info** When checked, the Info Box will be visible below any panels.
 * **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
     * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
-* **MEI Validation** In some versions, a version of [xml.js](https://github.com/DDMAL/xml.js/tree/relax-ng-support) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
+* **MEI Validation** In some versions, a version of [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 # Edit Mode
 
