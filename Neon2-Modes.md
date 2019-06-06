@@ -1,22 +1,22 @@
-Neon2 supports being deployed deployed in three modes and the program itself is loaded in one of four modes.
+Neon supports being deployed deployed in three modes and the program itself is loaded in one of four modes.
 
 # Standalone Mode
 
-This is the default mode of Neon2 and is both a deployment mode and program mode.
-Neon2 is served via a server written in express on port 8080 with images and MEI
+This is the default mode of Neon and is both a deployment mode and program mode.
+Neon is served via a server written in express on port 8080 with images and MEI
 files uploaded to this server.
 
-This mode is also what is used in some tests of Neon2.
+This mode is also what is used in some tests of Neon.
 
 # Rodan Mode
 
-This is a deployment mode and program mode of Neon2 that allows Neon2 to be used
+This is a deployment mode and program mode of Neon that allows Neon to be used
 as a job in [Rodan](https://ddmal.github.io/Rodan). This is not done directly,
 but through a [special wrapper](https://github.com/DDMAL/neon2-wrapper).
 
 # GitHub Pages Mode
 
-This is a deployment mode of Neon2 meant to be used with Jekyll configured as it is
+This is a deployment mode of Neon meant to be used with Jekyll configured as it is
 on GitHub Pages. It is also hosted as a demo on our [project page](https://ddmal.github.io/Neon2).
 It contains two program modes: a demo mode and a local storage mode.
 
@@ -29,7 +29,7 @@ in edit mode. (See the [[instructions|Instructions]] for more information.)
 
 ## Local Storage Mode
 
-This version allows a user to load a local MEI and background file into Neon2 within
+This version allows a user to load a local MEI and background file into Neon within
 the browser. They can be edited as normal with saving being to a database in the browser
 via [PouchDB](https://pouchdb.com). The download button will download the MEI file
 as it is in the browser.

@@ -1,7 +1,7 @@
 # Viewer Mode
 
-Neon2 starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`>= v3.x.x`).
-The left screen is a panel containing the rendered MEI file on top of the provided background image. The right of the screen is a control panel, with various options.
+Neon starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`>= v3.x.x`).
+The left screen is a panel containing the rendered MEI file on top of the provided background image. The right of the screen iNeonontrol panel, with various options.
 
 ## View Panel
 
@@ -29,7 +29,7 @@ The zoom button will reset the scale to 100% and snap the image to center (reset
 
 # Edit Mode
 
-Clicking the `Edit Mode` button in supported versions of Neon2 enables editor functionality and adds the insert and edit panels to the right side of the screen below the display panel. The button will also be replaced by a `File` tab allowing the user to save the MEI, download the MEI, download the background image, or revert the MEI to the original uploaded file.
+Clicking the `Edit Mode` button in supported versions of Neon enables editor functionality and adds the insert and edit panels to the right side of the screen below the display panel. The button will also be replaced by a `File` tab allowing the user to save the MEI, download the MEI, download the background image, or revert the MEI to the original uploaded file.
 
 ## Insert Panel
 
