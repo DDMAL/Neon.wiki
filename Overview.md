@@ -4,7 +4,7 @@
 
 Get the latest version of **Neon** by cloning the repository.
 ```
-git clone https://github.com/DDMAL/Neon2
+git clone https://github.com/DDMAL/Neon
 ```
 The `master` branch has all stable updates while `develop` is the latest and (hopefully) greatest!
 

@@ -1,4 +1,4 @@
-# Using Verovio for Neon.js
+# Using Verovio for Neon
 
 Neon's rendering and editing backbone is [Verovio](https://github.com/DDMAL/verovio). Ultimately the fork used here tends to differ from the [upstream version](https://github.com/rism-ch/verovio). Here are some tips for using Verovio in the context of developing for Neon.js:
 

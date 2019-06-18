@@ -1,9 +1,7 @@
 # Welcome to the Neon wiki!
 
 Go [[here|Overview#Setup]] to see instructions on installing and running Neon on your local system.
-You may also be interested in [[how to use Neon|Instructions]]. You can also try Neon with [our demo](https://ddmal.github.io/Neon2).
-
-Curious about the name? [[An explanation is here|Naming Convention]].
+You may also be interested in [[how to use Neon|Instructions]]. You can also try Neon with [our demo](https://ddmal.github.io/Neon).
 
 Having problems? See our section on [[reporting issues|Issues]].
 

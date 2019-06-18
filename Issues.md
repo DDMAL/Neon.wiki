@@ -2,7 +2,7 @@
 
 Have you found an issue in Neon? Here's what to do:
 
-1. Go to [our issue page](https://github.com/DDMAL/Neon2/issues)
+1. Go to [our issue page](https://github.com/DDMAL/Neon/issues)
 2. Search for you issue, keeping `is:issue` but removing `is:open`. It's possible someone else has already reported this issue and that it may be fixed, but not currently in the release you're using.
 3. If the issue has already been reported, feel free to add a comment with more information.
 4. If the issue hasn't been reported, then you should create a *new* issue. Please look at the section on writing a good issue report.

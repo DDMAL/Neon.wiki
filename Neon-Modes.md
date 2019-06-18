@@ -17,7 +17,7 @@ but through a [special wrapper](https://github.com/DDMAL/neon2-wrapper).
 # GitHub Pages Mode
 
 This is a deployment mode of Neon meant to be used with Jekyll configured as it is
-on GitHub Pages. It is also hosted as a demo on our [project page](https://ddmal.github.io/Neon2).
+on GitHub Pages. It is also hosted as a demo on our [project page](https://ddmal.github.io/Neon).
 It contains two program modes: a demo mode and a local storage mode.
 
 ## Demo Mode
