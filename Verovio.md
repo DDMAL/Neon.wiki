@@ -22,7 +22,13 @@ sed -i '' "s/-O3/-Os/" buildToolkit
 
 This can get the size down to 3.9 MB from 6.0 MB.
 
-## A note on the Node and Standalone Versions
+## Notes
+
+### A note on the Node and Standalone Versions
 
 Because of some issues with webpack (#326) we use a standalone toolkit of Verovio for production. But for testing we use the NPM package in `src/verovio-dev` since it integrates better with Jest.
 Ultimately both versions use the file `verovio-util/verovio.js` which is the raw emscripten output, but with some different helpers added (see `setup-verovio`, which draws from the build file for Verovio).
+
+### A note on Emscripten PATH variables
+
+Emscripten uses a different version of node.js (among other things) to compile to Web Assembly or asm.js. The typical way that emsdk exposes these to the compiler is by adding them to the path. Using the older version of node.js used for Emscripten for Neon purposes will result in unexpected behavior (e.g. tests failing for no apparent reason).
