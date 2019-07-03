@@ -1,33 +1,57 @@
-# Viewer Mode
+# Single- and Multi-Page Modes
 
-Neon starts in Viewer Mode and will remain this way until `Edit Mode` is clicked on a version supporting it (`>= v3.x.x`).
-The left screen is a panel containing the rendered MEI file on top of the provided background image. The right of the screen iNeonontrol panel, with various options.
+Neon supports loading a single page of a manuscript or multiple pages, with different requirements for each.
+Single page mode associates an image file, typically a PNG, with a single MEI file corresponding to the page.
+Multi page mode instead associates multiple MEI files with multiple canvases present in a [IIIF](https://iiif.io) manifest.
 
-## View Panel
+These modes load automatically depending on what is provided to Neon. After Neon starts, there are minimal differences
+between these two modes.
+Neon gets the information it needs using a [[Neon Manifest|Neon Manifest]]. Typically this does not need to be manually generated.
 
-The view panel has some interactive features in viewer mode.
+# Using Neon
 
-* **Info Box** Mousing over a neume, custos, or clef will open an info box below the control panel.
-    * This will show the shape and line number for clefs, the pitch for custos, and the shape (if known) and pitches of components for neumes.
-* **Panning** Holding shift, clicking, and dragging the view panel will cause the background image and MEI rendering to pan. If using a touch screen, dragging with two fingers also triggers panning.
+## Viewer Mode
 
-## Control Panel
+Upon successfully loading, Neon is in viewer mode. Viewer mode displays the source image or images with rendered MEI above. The MEI cannot be modified in
+this mode, but various visualization tools are available.
 
-In viewer mode, the control panel solely contains a display panel with the following options:
+To the left is a *view panel*, which will contain the source image(s) and any
+rendered MEI. In multi-page mode, the view panel is the [diva.js](https://ddmal.github.io/diva.js/) viewer.
+To the right is a display panel.
 
-* **Zoom** The zoom slider allows the user to scale the image between 25% and 400% its original size.
-The zoom button will reset the scale to 100% and snap the image to center (resetting pan).
-* **Opacity** The opacity sliders control the opacity of the background image and rendered MEI, going between 0% and 100% opacity. The opacity buttons will reset opacity to 100%.
-    * The "Neume Opacity" button and slider control the opacity of the rendered MEI.
-    * The "Image Opacity" button and slider control the opacity of the background image.
-* **Display Text** When checked, lyrics from the MEI file will be rendered, if available. Click on a text syllable to edit it after entering edit mode. Mouse over it to highlight the syllable it belongs to in the MEI.
-    * The lyrics are rendered at the bottom of the control panel. If no text is present, it will not be shown in viewer mode. In edit mode, syllables with no text are represented as a '&#x25CA;'.
-* **Display Info** When checked, the Info Box will be visible below any panels.
-* **Highlight** A dropdown with options to highlight different musical elements (staves, syllables, and neumes) in the MEI.
-    * This is useful in verifying that each element is logically part of the correct system, grouping, etc. It also looks pretty and helps distinguish the MEI from the background.
-* **MEI Validation** In some versions, a version of [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
+### View Panel
 
-# Edit Mode
+The view panel has interactive features in viewer mode.
+
+* **Info Box** - Mousing over a neume, custos, or clef will open an info box
+below the display panel. This will provide the pitch of the element, if applicable, or the staff line it appears on.
+    * For neumes, Neon will attempt to determine the shape of the neume via its contour.
+    * For clefs, Neon will report whether it is a C or F clef.
+* **Panning** - The user can move the image and rendered MEI in all four directions.
+    * In single-page mode, holding the Shift key, clicking, and dragging will result in panning.
+    * In multi-page mode, scrolling will result in panning. Note that holding shift and scrolling vertically will cause horizontal scrolling.
+* **Zooming** - The user can zoom in or out on the contents of the view panel.
+    * In single-page mode, this can be done by holding the Shift key and scrolling. There is also a zoom slider in the display panel.
+    * In multi-page mode, this can be done by double clicking on the contents to zoom in. Zooming out can be done by holding the Ctrl key and double clicking. There are also zoom in and zoom out buttons near the top left of the diva.js viewer.
+
+### Display Panel
+
+The display panel consists of various tools and options to aid in visualization, as well as a report on the status of the MEI file of the *active* page. The active page is whatever page occupies most of the view panel in multi-page mode. In single-page mode, it is always the one page.
+
+* **Zoom Slider** - The zoom slider allows the user to scale the image between 25% and 400% its original size. There is also a zoom button that resets the zoom to 100% and snaps the image to center.
+    * *The zoom slider is only present in single-page mode.*
+* **Opacity Sliders** - Two opacity sliders are present to control to opacity of the background image(s) and the rendered MEI file(s). Opacity ranges from 0% to 100% and the buttons reset opacity to 100% for their respective slider.
+    * The "Glyph Opacity" button and slider control the opacity of the rendered MEI.
+    * The "Image Opacity" button and slider control the opacity of the background image(s).
+* **Display Text** - When checked, lyrics from the MEI file are rendered (if available). For more information, see [information on lyrics](#Text).
+* **Display Text BBoxes** - When checked, bounding boxes for text will be
+rendered in the view panel. For more information, see [information on lyrics](#Text).
+* **Display Info** - When checked, the Info Box is visible below any panels on the right side of the screen. Otherwise no mouseover info is displayed.
+* **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colors.
+This is based on how elements are grouped in the MEI file. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
+* **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
+
+## Edit Mode
 
 Clicking the `Edit Mode` button in supported versions of Neon enables editor functionality and adds the insert and edit panels to the right side of the screen below the display panel. The button will also be replaced by a `File` tab allowing the user to save the MEI, download the MEI, download the background image, or revert the MEI to the original uploaded file.
 
