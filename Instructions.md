@@ -43,37 +43,52 @@ The display panel consists of various tools and options to aid in visualization,
 * **Opacity Sliders** - Two opacity sliders are present to control to opacity of the background image(s) and the rendered MEI file(s). Opacity ranges from 0% to 100% and the buttons reset opacity to 100% for their respective slider.
     * The "Glyph Opacity" button and slider control the opacity of the rendered MEI.
     * The "Image Opacity" button and slider control the opacity of the background image(s).
-* **Display Text** - When checked, lyrics from the MEI file are rendered (if available). For more information, see [information on lyrics](#Text).
+* **Display Text** - When checked, lyrics from the MEI file are rendered (if available). For more information, see [information on lyrics](#text-viewing-and-editing).
 * **Display Text BBoxes** - When checked, bounding boxes for text will be
-rendered in the view panel. For more information, see [information on lyrics](#Text).
+rendered in the view panel. For more information, see [information on lyrics](#text-viewing-and-editing).
 * **Display Info** - When checked, the Info Box is visible below any panels on the right side of the screen. Otherwise no mouseover info is displayed.
 * **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colors.
 This is based on how elements are grouped in the MEI file. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
 * **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
-## Edit Mode
+## Edit and Insert Modes
 
-Clicking the `Edit Mode` button in supported versions of Neon enables editor functionality and adds the insert and edit panels to the right side of the screen below the display panel. The button will also be replaced by a `File` tab allowing the user to save the MEI, download the MEI, download the background image, or revert the MEI to the original uploaded file.
+Edit mode can be entered from viewer mode by clicking the "Edit Mode" button in the upper left corner of the screen. This will result in a few immediate changes:
 
-## Insert Panel
+* Two new panels &mdash; the insert panel and the edit panel &mdash; appear below the display panel.
+* The "Edit Mode" button is replaced by a "File" dropdown menu with various options.
 
-The insert panel contains controls to select what elements to insert into the MEI. In insert mode, the cursor over the view panel will appear to be crosshairs instead of a regular pointer. The elements to insert are grouped into tabs:
+These layout changes will remain the same in both edit mode and insert mode.
+After leaving viewer mode, it cannot be re-entered without reloading Neon. All the features of viewer mode remain present.
+
+### Differentiating Edit and Insert Modes
+
+The edit and insert panels let the user know what mode Neon is in after leaving viewer mode. In edit mode, the heading of the edit panel is tinted red and the text is bolded. In insert mode, the heading of the insert panel is tinted red and the text is bolded.
+
+### Insert Panel
+
+The insert panel provides access to the various kinds of musical elements that can be inserted into the active page. Clicking on the image of one of these elements will cause Neon to enter insert mode. In insert mode, the selected insert element is inserted where the user clicks on the view panel. The musical elements that can be inserted are grouped into tabs:
 
 * Neume
     * Allows insertion of a punctum, virga, inclinatum, or custos.
-    * A single click on the point where the *center* of that element will be triggers the insert. Neon will try to snap an inserted element to the closest pitch.
+    * The element is inserted *centered around where the user clicks*, but snapped to the nearest pitch position of the system.
 * Groupings
-    * Allows for quick insertion of various grouped neumes.
+    * Allows insertion of common grouped neumes.
 * Clef
     * Allows insertion of a C or F clef.
-    * A single click on the line will insert the clef on that line.
+    * The clef is inserted on the line of a system the user clicks on.
 * System
-    * Allows insertion of a new system in order (by left-to-right and top-to-bottom).
-    * Insert action requires two clicks: first is the upper left corner of the system and second is the lower right corner of the system.
+    * Allows the insertion of a new system.
+    * The system is inserted in-order (by left-to-right and top-to-bottom ordering).
+    * This insert action requires two clicks: the first click selects the upper left corner of the new system, and the second click selects the lower right corner of the system.
 
-Every type of insert action *except system* will stay in insert mode. This can be cancelled by pressing the escape button on the keyboard or clicking *outside* of the view panel. System insertion will exit insert mode once completed.
+Every type of insert action *except system* will not cause Neon to exit insert mode. In all cases, a user can leave insert mode and enter edit mode by:
 
-## Edit Panel
+* Pressing the Escape key on the keyboard;
+* Clicking outside of the view panel and the insert panel; or
+* Clicking on the "Return to Edit Mode" button below the edit panel.
+
+### Edit Panel
 
 The edit panel contains buttons to control what to select by, along with various buttons for different generic editor actions. Selection can be done by clicking directly on a glyph or by drag-selecting.
 
@@ -114,6 +129,8 @@ Selecting multiple neume components or neumes will give an option to group them 
 ## Notifications
 
 Notifications may sometimes appear in the upper left corner of the screen. They will give the user information on if the user is in insert mode or regular edit mode. It will also notify the user about the results of actions performed (see below). Notifications will disappear after 5 seconds or immediately if clicked by the user.
+
+## Text Viewing and Editing
 
 ## Actions
 
