@@ -57,6 +57,7 @@ Edit mode can be entered from viewer mode by clicking the "Edit Mode" button in 
 
 * Two new panels &mdash; the insert panel and the edit panel &mdash; appear below the display panel.
 * The "Edit Mode" button is replaced by a "File" dropdown menu with various options.
+    * See [the File Menu Actions section](#file-menu-actions) for more information.
 
 These layout changes will remain the same in both edit mode and insert mode.
 After leaving viewer mode, it cannot be re-entered without reloading Neon. All the features of viewer mode remain present.
@@ -90,18 +91,14 @@ Every type of insert action *except system* will not cause Neon to exit insert m
 
 ### Edit Panel
 
-The edit panel contains buttons to control what to select by, along with various buttons for different generic editor actions. Selection can be done by clicking directly on a glyph or by drag-selecting.
+The edit panel contains buttons to control what to select by. Note that clefs and custos can be selected when selecting by syllable, neume, or neume component. For more information on selecting, see [the selection section](#selecting-elements).
 
-* Select By Buttons
-    * Syllable selection will automatically select all the neumes in a syllable if one is clicked or contained in a drag-select. Clefs and custos can also be selected as if they were syllables.
-    * Neume selection will automatically select all the components of a neume if one is selected. Clefs and custos can also be selected as if they were neumes.
-    * Neume component selection will allow selection by the component of a neume. Clefs and custos can also be selected as if they were neume components.
-    * Staff selection will automatically select the *entire staff* and every element attached to it. This allows for dragging a staff. Individual elements cannot be selected.
-    * Selection can be ended by clicking on a blank area of the page or pressing the escape button.
-* Undo will undo the last editor action. This means dragging, inserting, deleting, and other actions. Changes in the display are not handled by this.
-* Redo undoes the undo. The redo stack is cleared when a new action is performed.
-* Save changes manually writes the file.
-* Delete will remove any selected elements from the rendering of the MEI and the MEI itself.
+* **Syllable** - Select by the `<syllable>` tag in MEI.
+* **Neume** - Select by the `<neume>` tag in MEI.
+* **Neume Component** - Select by the `<nc>` tag in MEI.
+* **Staff** - Select by the `<staff>` tag in MEI.
+
+### Selecting Elements
 
 ### Context Options
 
@@ -132,8 +129,9 @@ Notifications may sometimes appear in the upper left corner of the screen. They 
 
 ## Text Viewing and Editing
 
-## Actions
+## File Menu Actions
 
-* **Save** Save the file stored on the server.
-* **Revert** Revert to the originally uploaded file, discarding any changes *even if these changes have been saved on the server*. The page will automatically refresh.
-* **Autosave** There is no button for this, but on every editor action (excluding undo and redo) an autosave file will be generated. In the standalone version of Neon, reloading when there is an autosave newer than the regular save creates an option to restore the autosave in case something happened and work may be lost. In the Rodan version, autosave is reloaded automatically since there is no difference between the regular save and autosave.
+* **Save** - Save the changes made so far. This first attempts to update the MEI files from the server it fetched them from. If this fails, it will track the changes of the file locally. For more information, see [[the page on Neon manifests|Neon Manifest]].
+* **Save and Export File** - Saves the changes made so far and downloads a Neon manifest file reflecting all the changes made.
+* **Download MEI** - Downloads the MEI file for the active page.
+* **Revert** Revert to the originally uploaded file, discarding any changes. The page will automatically refresh.
