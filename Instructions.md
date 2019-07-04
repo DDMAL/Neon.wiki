@@ -100,34 +100,63 @@ The edit panel contains buttons to control what to select by. Note that clefs an
 
 ### Selecting Elements
 
+Musical elements can be selected in one of four ways: syllable, neume, neume component, or staff. Selected elements are highlighted in red.
+Elements can *only* be selected in edit mode.
+
+Whenever any selection is made, [extra actions](#context-options) will appear below the edit panel. A "Delete" button will always appear, which deletes the selected elements. Other actions are made available if they are applicable given the selection made.
+
+The user can select elements in two ways: by clicking or by dragging. Clicking directly on a glyph of an element that can be selected will naturally select it.
+To continue selecting multiple elements, a user can either hold the Ctrl key (on Windows or Linux) or the Command key (on Mac OS) and click on the other elements to select.
+
+Dragging involves clicking on the background, holding, and moving the mouse to draw a box around the musical elements to select. If any part of an element is contained in the box it will be selected.
+
 ### Context Options
 
-A new bar appears on the edit panel when certain elements are selected:
-* Syllables
-    * When selecting two or more syllables, the option to merge them into a single syllable is given.
-    * When selecting a single syllable, the option to ungroup each neume within the syllable into their own syllable is given.
-* Neumes
-    * When selecting two or more neumes, the option to group them into a single syllable is given.
-    * When selecting a single neume, the option to ungroup each neume component within the neume into their own neume is given as well as the option to change the neume grouping.
-* Neume Components
-    * When selecting two or more neume components, the option to group them into a single neume is given.
-    * When selecting exactly two descending neumes within the same neume, the option to toggle them into a ligature is given.
-    * When selecting a single ligature, the option to toggle the ligature is given.
-    * When selecting a single neume component, the option to change the head shape of the neume is given.
-* Staves
-    * When selecting two staves on the same line, the option to merge them into a single staff is given.
-    * When selecting one staff, the option to split is given. The user can click where the staff should be split into two, or on another staff which will be split instead.
-    * When selecting one staff, a box will appear around the staff allowing the user to resize by dragging on the edges of the box.
+Context options are made available below the edit panel when certain elements are selected. For information on making selections, see [the edit panel](#edit-panel) and [selecting elements](#selecting-elements).
+The options are specific to what the user is selecting by. In all cases, the selection can be deleted.
+
+* Syllable
+    * If one syllable is selected, the option is given to *ungroup* such that each neume in the syllable becomes its own syllable in the staff.
+    * If two or more syllables on the same staff are selected, the option is given to *merge* the neumes in each syllable into an single syllable.
+* Neume
+    * If one neume is selected, the options to change the grouping and ungroup are given.
+        * Changing the grouping means changing the contour and number of neume components in the neume to match the selected neume grouping.
+        * Ungrouping the neume means to separate the neume components of the neume into separate neumes.
+    * If two or more neumes in the same staff are selected, the option is given to group the neumes into a single syllable.
+* Neume Component
+    * If one neume component is selected, the option is given to change the head shape of the neume component to be either a punctum, inclinatum, or virga.
+    * If two neume components are selected that are part of the same neume *and* the second neume component is of a lower pitch than the first, the option is given to toggle the components being a ligature.
+    * If two or more neume components are selected that are part of the same syllable, the option is given to group the neume components into a single neume.
+* Staff
+    * If a single staff is selected, the option is given to split the staff into two staves and to resize the staff.
+        * Clicking the "Split" button begins the process of splitting a staff. Then clicking on the staff where the staff should be split on the y-axis will cause the staff to become two staves where each new staff logically contains the elements on it.
+        * The staff can be resized using the black box surrounding the staff. Clicking and dragging on any of the sides will cause the bounding box of the staff to change. The graphic will not be updated until the user releases the button.
+    * If two staves are selected that are roughly in the same y-position, the option is given to merge the staves into a single staff containing all the elements previously in the separate staves.
+* Clef
+    * If a single clef is selected, the option is given to change the shape of it to be either a C clef or an F clef. The pitches of the neume components that follow will update automatically.
+
+Note that there are no context options for a selected custos.
 
 ### Grouping
 
-Selecting multiple neume components or neumes will give an option to group them into a single neume or syllable respectively. Note that grouping will only be presented as an option if the second level up of the selected elements is the same (e.g. the selected neume components are in the same syllable). Selecting a neume or syllable will give the option to ungroup them into separate neumes within the same syllable, or separate syllables respectively.
+Musical elements can be grouped and ungrouped as described in [the section on context options](#context-options) based on MEI tag. The hierarchy of tags where grouping is applicable is:
+```
+Staff > Layer > Syllable > Neume > Neume Component
+```
+Elements can be grouped generally speaking if the following requirements are satisfied:
+
+* The elements are of the same type (e.g. all the elements are neumes); and
+* The parent element of the parent element of the elements is the same element (e.g. the elements are neumes and are in the same layer).
+
+These requirements exist to ensure there are no assumptions made in Neon about how the user wants the resulting group to be. For example if two neume components in two different syllables were grouped, it would be ambiguous if the new neume should be part of the first syllable, the second syllable, or a new third syllable. If the neume components were part of the same syllable, as is required by Neon, this ambiguity is avoided.
 
 ## Notifications
 
 Notifications may sometimes appear in the upper left corner of the screen. They will give the user information on if the user is in insert mode or regular edit mode. It will also notify the user about the results of actions performed (see below). Notifications will disappear after 5 seconds or immediately if clicked by the user.
 
 ## Text Viewing and Editing
+
+*This section is in progress.*
 
 ## File Menu Actions
 
