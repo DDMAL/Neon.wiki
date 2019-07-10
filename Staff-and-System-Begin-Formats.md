@@ -12,7 +12,7 @@ Here is a representation of the same snippet of a syllable split across two
 staves in both encoding formats. Using `<staff>` tags:
 
 ```xml
-<system>
+<section>
     <staff xml:id="group1" facs="zone1" n="1">
         <layer n="1">
             <clef shape="C" line="3" />
@@ -33,13 +33,13 @@ staves in both encoding formats. Using `<staff>` tags:
             </syllable>
         </layer>
     </staff>
-</system>        
+</section>        
 ```
 
 And using `<sb>` tags:
 
 ```xml
-<system>
+<section>
     <staff n="1">
         <layer n="1">
             <sb xml:id="group1" facs="zone1" />
@@ -57,7 +57,7 @@ And using `<sb>` tags:
             </syllable>
         </layer>
     </staff>
-</system>
+</section>
 ```
 
 ### Explanation
