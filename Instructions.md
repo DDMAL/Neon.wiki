@@ -97,6 +97,8 @@ The edit panel contains buttons to control what to select by. Note that clefs an
 * **Neume** - Select by the `<neume>` tag in MEI.
 * **Neume Component** - Select by the `<nc>` tag in MEI.
 * **Staff** - Select by the `<staff>` tag in MEI.
+* **BBox** - Select by Text Bounding Box, tied to the `<syl>` tag in MEI. 
+    * Only visible when `Display Text BBoxes` is checked. See [Text Viewing and Editing](#text-viewing-and-editing)
 
 ### Selecting Elements
 
@@ -156,7 +158,41 @@ Notifications may sometimes appear in the upper left corner of the screen. They 
 
 ## Text Viewing and Editing
 
-*This section is in progress.*
+You can view and edit the text and text bounding boxes in Neon. In MEI a `<syllable>` element can have a `<syl>` child, which can contain text and can have facsimile (coordinates) information. If an MEI file is loaded into Neon where some of the `<syllable>`s dont have `<syl>` children, verovio will populate the syllables with syl children without text. Similarly, if a `<syl>` element doesn't have facsimile information verovio will automatically generate a bounding box for the syl.
+
+### Text
+
+By clicking `Display Text` in the display panel, a box in the bottom right will appear with the text from the current MEI page. If an empty `<syl>` element was generated for a syllable, its text is represented by the &#x25CA; symbol. By mousing over the text, the syllable (and bounding box) associated with the text will be highlighted in the viewer.
+
+While in edit mode, you can edit text by clicking on it. A box will appear to type in the new text value.
+
+### Bounding Boxes
+
+By clicking `Display Text BBoxes` in the display panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. 
+
+While displaying the bounding boxes and in edit mode, you can click the `BBox` button in the Edit Panel. The bounding boxes have many of the same editing features as the neumes and staves. Editing features include:
+
+* Clicking to select a bounding box. This will highlight it and any neume associated with it in red
+* Clicking and dragging the bounding box to a new location. This works in exactly the same way as with neumes and staves
+* Resizing the bounding box. This works in the same way as resizing staves. Click and drag the sides of the black rectangle that is drawn around the bounding box when it is selected will resize it
+* Selecting multiple bounding boxes by clicking at some point in the background and dragging to draw a box around the bounding boxes to select. When selecting multiple bounding boxes you can move them but not resize them.
+
+#### Bounding boxes and grouping/ungrouping
+
+Grouping and ungrouping syllables affects their `<syl>` children (since a `<syllable>` can have at most one `<syl>` child) which means that it also affects their bounding boxes. 
+
+When grouping two syllables together their bounding boxes will be merged into one, which will be the smallest rectangle to comprise the full area of both of the original boxes. In other words, the grouped bounding box will comprise both of the originals and any space in between them. 
+
+When ungrouping a syllable into two new ones, a new bounding box with an arbitrary size and position will be created for the new syllable that is created. 
+
+#### "Inserting" bounding boxes
+
+There is no way in Neon to actually insert a new bounding box in way that you insert neumes. This is because bounding boxes are really just the coordinate values of the MEI `<syl>` element, which can't exist without a `<syllable>` parent. Having a `<syllable>` without any neumes doesn't make any sense, so a bounding box needs to be associated to some neumes in order to exist. This also means that there's no way to change which neumes/syllable a bounding box is associated with.
+
+Instead, you should use the dragging, resizing, and grouping functions. Here are some example use cases where you might want to insert or re-associate a bounding box:
+* If a bounding box is associated with the wrong syllables, the bounding box should be moved and resized to the correct text. 
+* If a piece of text doesn't have a bounding box, find the bounding box that is associated with the neumes associated with that piece of text and drag/resize it to the correct position.
+* If there are more actual syllables in the text than bounding boxes, then ungroup the appropriate syllable and drag/resize the newly created bounding box to the piece of text.
 
 ## File Menu Actions
 

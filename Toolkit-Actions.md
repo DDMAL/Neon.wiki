@@ -24,6 +24,29 @@ Here is what the parameters mean:
 * "y": The change in the y-position for the element being dragged, in SVG units.
     * Note that the coordinate system has an upward-facing y-axis. That is, moving an element towards the top of the window has a positive y value.
 
+### Resize
+
+A resize JSON action (for bounding boxes and staves only) is formatted as follows:
+```json
+{
+    "action": "resize",
+    "param": {
+        "elementId": "m-1234-5678",
+        "ulx": 1,
+        "uly": 2,
+        "lrx": 3,
+        "lry": 4
+    }
+}
+```
+Here is what the parameters mean:
+
+* "elementId": The unique ID of the element being resized. For staves this id is the id of the stave, for bounding boxes this is the id of the '<syl>'
+* "ulx": The new **U**pper **L**eft **X** coordinate for the staff/bounding box in SVG units.
+* "uly": The new **U**pper **L**eft **Y** coordinate for the staff/bounding box in SVG units.
+* "lrx": The new **L**ower **R**ight **X** coordinate for the staff/bounding box in SVG units.
+* "lry": The new **L**ower **R**ight **Y** coordinate for the staff/bounding box in SVG units.
+
 ### Insert
 
 An insert JSON action is formatted as follows:
@@ -48,8 +71,8 @@ Here is what the parameters mean:
 * "elementType": The type of element to insert. This is either "nc" (neume component), "clef", "staff", or "custos".
 * "staffId": The `xml:id` or ID of the `<g>` tag of the staff to place this new element on. If set to "auto", then Verovio will find the closest staff to the point where the element is to be inserted.
 If another staff is being inserted, then this is the staff whose attributes (number of lines, notation type, etc.) will be used as a base for the new staff.
-* "ulx": The absolute x-position of the element to be inserted, in SVG units. This will be the **u**pper **l**eft **x** position of the glyph.
-* "uly": The absolute y-posiiton of the element to be isnerted, in SVG units. This will be the **u**pper **l**eft **y** position of the glyph.
+* "ulx": The absolute x-position of the element to be inserted, in SVG units. This will be the **U**pper **L**eft **X** position of the glyph.
+* "uly": The absolute y-posiiton of the element to be isnerted, in SVG units. This will be the **U**pper **L**eft **Y** position of the glyph.
 * "lrx": The lower right x-position of the element to be inserted. *Only for staff insertion*.
 * "lry": The lower right y-position of the element to be inserted. *Only for staff insertion*.
     * Note that here "ulx" and "uly" define a point *in the SVG coordinate system*. That is, the upper left corner of the SVG is the origin.
