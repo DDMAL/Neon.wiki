@@ -72,7 +72,7 @@ Here is what the parameters mean:
 * "staffId": The `xml:id` or ID of the `<g>` tag of the staff to place this new element on. If set to "auto", then Verovio will find the closest staff to the point where the element is to be inserted.
 If another staff is being inserted, then this is the staff whose attributes (number of lines, notation type, etc.) will be used as a base for the new staff.
 * "ulx": The absolute x-position of the element to be inserted, in SVG units. This will be the **U**pper **L**eft **X** position of the glyph.
-* "uly": The absolute y-posiiton of the element to be isnerted, in SVG units. This will be the **U**pper **L**eft **Y** position of the glyph.
+* "uly": The absolute y-position of the element to be inserted, in SVG units. This will be the **U**pper **L**eft **Y** position of the glyph.
 * "lrx": The lower right x-position of the element to be inserted. *Only for staff insertion*.
 * "lry": The lower right y-position of the element to be inserted. *Only for staff insertion*.
     * Note that here "ulx" and "uly" define a point *in the SVG coordinate system*. That is, the upper left corner of the SVG is the origin.
