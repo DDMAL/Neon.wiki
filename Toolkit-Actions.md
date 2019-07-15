@@ -79,9 +79,9 @@ If another staff is being inserted, then this is the staff whose attributes (num
 * "attributes": An optional parameter containing a set of key-value pairs to define attributes of the new element. Not all attributes are supported, and for some element types insertion may fail if a required attribute is unspecified.
     * For "nc" (neume component), an inclinatum can be added with the key-value pair "tilt" and "se" and a virga can be added with the key-value pair "tilt" and "n".
     * For "custos", no attributes are currently supported.
-    * For "clef", the key "shape" must be specified with the shape of the clef to add. Accepted values are "C" and "F".
+    * For "clef", the key "shape" must be specified with the shape of the clef to add. Accepted values are "C" and "F". If shape is not given, clef insertion will fail.
     * For "staff", no attributes are currently supported.
-    If shape is not given, clef insertion will fail.
+    
 
 ### Remove
 
