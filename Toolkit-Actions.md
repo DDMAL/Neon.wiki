@@ -166,6 +166,61 @@ A merge system JSON action moves each element of the staves whose IDs are given 
 ```
 The element IDs are the unique element ID of **staves**. Putting an ID that is not from a staff element will cause the merge to fail. The order of these IDs does not matter. The ID of the staff that inherits the other staff elements will be returned in the Edit Info.
 
+### Split Staff
+
+A split action splits a staff into two separate staves on a certain x-axis coordinate.
+```json
+{
+  "action": "split",
+  "param": {
+    "elementId": "staffId",
+    "x": 1234
+  }
+}
+```
+
+Musical elements on the staff left of the x-coordinate belong to the left staff. Musical elements to the right belong to the right staff.
+
+### Set Syl Text
+
+This action sets the text of a syl tag in a syllable element. The `elementId` must be the ID of either the `<syl>` itself or the parent syllable element.
+```json
+{
+  "action": "setText",
+  "param": {
+    "elementId": "sylOrSyllableId",
+    "text": "text content"
+  }
+}
+```
+
+### Set Clef
+
+This action updates the shape of a clef.
+```json
+{
+  "action": "setClef",
+  "param": {
+    "elementId": "clefId",
+    "shape": "newShape"
+  }
+}
+```
+
+### Toggle Ligature Action
+
+This will toggle the `ligated` attribute on two `<nc>` elements provided in an array.
+```json
+{
+  "action": "toggleLigature",
+  "param": {
+    "elementIds": [ "firstNc", "secondNc" ],
+    "isLigature": "true or false"
+  }
+}
+```
+
+
 ## Edit Info
 
 Verovio also has a function under the editor toolkit called `EditInfo`. This gives us access to more information about the action performed than whether or not it succeeded. As of now, this only provides any information for the `insert` action, where it contains the ID of the new element. This makes it easier to locate the new element, especially when Neon is being used in a headless environment.
