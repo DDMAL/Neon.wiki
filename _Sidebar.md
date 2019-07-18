@@ -1,6 +1,7 @@
 #### [[Home]]
 
-#### [[Instructions]]
+#### General
+* [[Instructions]]
 * [[Overview]]
 * [[Deploying Neon]]
 
@@ -16,3 +17,4 @@
 
 #### Algorithms
 * [[Drag Action]]
+* [[Clef Dragging]]
