@@ -1,0 +1,1 @@
+&copy; 2018-2019 Distributed Digital Archives and Libraries Lab
