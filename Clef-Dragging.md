@@ -4,6 +4,8 @@ To this end, the pitch of neumes needs to change when clefs are being dragged. T
 * **Case 1**: The clef that is being dragged stays between the same two clefs. In this case some elements may need to change pitch since they are now associated with a different clef, while others may need to have their pitch changed because the line of the clef being dragged can change.
 * **Case 2**: A clef is dragged across another clef. In this case elements may need to have their pitch changed, since their association may have changed to or from the clef being dragged.
 
+In the depiction below, Circles represent clefs, with the line of the clef being the subscript number. Neumes are represented by the squares.
+
 ![Clef dragging cases](images/Clef-Dragging-Cases.svg)
 
 A more detailed description of the cases and the algorithm to change pitches is included in a comment in the editortoolkit_neume.cpp file in DDMAL/Verovio, in the drag function
