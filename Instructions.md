@@ -170,11 +170,11 @@ While in edit mode, you can edit text by clicking on it. A box will appear to ty
 
 By clicking `Display Text BBoxes` in the display panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. 
 
-While displaying the bounding boxes and in edit mode, you can click the `BBox` button in the Edit Panel. The bounding boxes have many of the same editing features as the neumes and staves. Editing features include:
+While displaying the bounding boxes and in edit mode, you can click the `BBox` button in the Edit Panel. The bounding boxes have many of the same editing features as the neumes and staves. These include:
 
 * Clicking to select a bounding box. This will highlight it and any neume associated with it in red
 * Clicking and dragging the bounding box to a new location. This works in exactly the same way as with neumes and staves
-* Resizing the bounding box. This works in the same way as resizing staves. Click and drag the sides of the black rectangle that is drawn around the bounding box when it is selected will resize it
+* Resizing the bounding box. This works in the same way as resizing staves: when you select a bounding box, a black rectangle will appear surrounding it. Click and drag the edges of this rectangle to resize the bounding box.
 * Selecting multiple bounding boxes by clicking at some point in the background and dragging to draw a box around the bounding boxes to select. When selecting multiple bounding boxes you can move them but not resize them.
 
 #### Bounding boxes and grouping/ungrouping
