@@ -220,6 +220,24 @@ This will toggle the `ligated` attribute on two `<nc>` elements provided in an a
 }
 ```
 
+### Change Skew
+
+This adjusts the skew angle of a bounding box of a staff element.
+This is done using the change in the y-direction in a device context (i.e. positive-y is down) and the
+side of the staff being moved.
+
+```json
+{
+  "action": "changeSkew",
+  "param": {
+    "elementId": "id-of-staff",
+    "dy": -42,
+    "rightSide": true
+  }
+}
+```
+The above action would adjust the skew of the staff with ID `id-of-staff` by moving the right side of it in the negative-y direction by 42 units. This would also update upper left and lower right points in the facsimile for this element.
+
 
 ## Edit Info
 
