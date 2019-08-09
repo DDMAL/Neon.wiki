@@ -14,6 +14,7 @@
 * [[Issues]]
 * [[Toolkit Actions]]
 * [[Verovio]]
+* [[Creating a Release|Releases]]
 
 #### Algorithms
 * [[Drag Action]]
