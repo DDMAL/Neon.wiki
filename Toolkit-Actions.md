@@ -238,6 +238,18 @@ side of the staff being moved.
 ```
 The above action would adjust the skew of the staff with ID `id-of-staff` by moving the right side of it in the negative-y direction by 42 units. This would also update upper left and lower right points in the facsimile for this element.
 
+### Change Staff
+
+This re-associates an element to the nearest staff. If the pitch of it or any other elements needs to change to stay in the same position that will also occur. It logs a warning (but doesn't fail) if the element is already part of the staff it is closest to.
+
+```json
+{
+  "action": "changeStaff",
+  "param": {
+    "elementId": "id-of-element",
+  }
+}
+```
 
 ## Edit Info
 
