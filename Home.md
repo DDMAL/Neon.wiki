@@ -5,4 +5,4 @@ You may also be interested in [[how to use Neon|Instructions]]. You can also try
 
 Having problems? See our section on [[reporting issues|Issues]].
 
-Looking for the original Neon.js? You can find it [here](https://github.com/DDMAL/Neon.js).
+Looking for the original Neon.js? You can find it [here](https://github.com/DDMAL/Neon.js-Legacy-).
