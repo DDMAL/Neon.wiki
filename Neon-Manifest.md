@@ -38,8 +38,7 @@ The media type will be `application/mei+xml`.
 
 ## The `@context`
 
-Currently Neon only supports writing out the context field and no IRI is provided
-to a pre-existing context field. At the time of writing, the context must be:
+Currently Neon supports writing out the context field or a URL to the expected context. At the time of writing, the context must be:
 ```json
 [
     "http://www.w3.org/ns/anno.jsonld",
@@ -59,28 +58,13 @@ to a pre-existing context field. At the time of writing, the context must be:
     }
 ]
 ```
+or far more succinctly `https://ddmal.music.mcgill.ca/Neon/contexts/1/manifest.jsonld`.
 
 ## Manifest Example
 
 ```json
 {
-    "@context": [
-        "http://www.w3.org/ns/anno.jsonld",
-        {
-            "schema": "http://schema.org/",
-            "title": "schema:name",
-            "timestamp": "schema:dateModified",
-            "image": {
-                "@id": "schema:image",
-                "@type": "@id"
-            },
-            "mei_annotations": {
-                "@id": "Annotation",
-                "@type": "@id",
-                "@container": "@list"
-            }
-        }
-    ],
+    "@context": "https://ddmal.music.mcgill.ca/Neon/contexts/1/manifest.jsonld",
     "@id": "https://ddmal.github.io/Neon/manifests/Salzinnes.jsonld",
     "title": "Salzinnes, CDN-Hsmu M2149.L4",
     "timestamp": "2019-06-27T13:01:25-0400",
