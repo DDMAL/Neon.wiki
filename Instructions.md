@@ -70,14 +70,13 @@ The edit and insert panels let the user know what mode Neon is in after leaving 
 
 The insert panel provides access to the various kinds of musical elements that can be inserted into the active page. Clicking on the image of one of these elements will cause Neon to enter insert mode. In insert mode, the selected insert element is inserted where the user clicks on the view panel. The musical elements that can be inserted are grouped into tabs:
 
-* Neume
-    * Allows insertion of a punctum, virga, inclinatum, or custos.
-    * The element is inserted *centered around where the user clicks*, but snapped to the nearest pitch position of the system.
+* Primitive Elements
+    * Allows insertion of neume components (punctum, virga, inclinatum), clefs (C, F), and custos.
+    * The element is inserted *centered around where the user clicks* and snaps to the nearest pitch position of the system.
+    * For clefs, the element is inserted to the nearest line where the user clicks.
 * Groupings
     * Allows insertion of common grouped neumes.
-* Clef
-    * Allows insertion of a C or F clef.
-    * The clef is inserted on the line of a system the user clicks on.
+    * The grouping is inserted with the first neume component centered on where the user clicks.
 * System
     * Allows the insertion of a new system.
     * The system is inserted in-order (by left-to-right and top-to-bottom ordering).
