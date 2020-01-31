@@ -31,7 +31,7 @@ below the display panel. This will provide the pitch of the element, if applicab
     * In single-page mode, holding the Shift key, clicking, and dragging will result in panning.
     * In multi-page mode, scrolling will result in panning. Note that holding shift and scrolling vertically will cause horizontal scrolling.
 * **Zooming** - The user can zoom in or out on the contents of the view panel.
-    * In single-page mode, this can be done by holding the Shift key and scrolling. There is also a zoom slider in the display panel.
+    * In single-page mode, this can be done by holding the Shift key and scrolling or by using the + and - keys. There is also a zoom slider in the display panel.
     * In multi-page mode, this can be done by double clicking on the contents to zoom in. Zooming out can be done by holding the Ctrl key and double clicking. There are also zoom in and zoom out buttons near the top left of the diva.js viewer.
 
 ### Display Panel
