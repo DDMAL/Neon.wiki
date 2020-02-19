@@ -1,7 +1,10 @@
 # Welcome to the Neon wiki!
 
-Go [[here|Overview#Setup]] to see instructions on installing and running Neon on your local system.
-You may also be interested in [[how to use Neon|Instructions]]. You can also try Neon with [our demo](https://ddmal.github.io/Neon).
+If you're new to Neon, we recommend getting started with [our demo](https://ddmal.music.mcgill.ca/Neon) and checking out the [[quick start guide|Quick Start]].
+
+To get started with development, go to the [[full setup page|Overview#Setup]] for instructions on installing and running Neon on your local system.
+
+You may also be interested in [[how to use Neon|Instructions]].
 
 Having problems? See our section on [[reporting issues|Issues]].
 

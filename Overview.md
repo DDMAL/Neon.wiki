@@ -10,7 +10,7 @@ The `master` branch has all stable updates while `develop` is the latest and (ho
 
 ### Requirements
 
-[Yarn](https://yarnpkg.com) is used to handle dependencies for **Neon**. Follow the [installation instructions](https://yarnpkg.com/en/docs/install) for your system and then simply run
+[Yarn](https://yarnpkg.com) is used to handle dependencies for **Neon**. Follow the [installation instructions](https://classic.yarnpkg.com/en/docs/install) for your system and then simply run
 ```
 yarn install
 ```

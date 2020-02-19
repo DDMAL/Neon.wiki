@@ -23,4 +23,4 @@ The issue title should either be a brief description of what happens or an error
 
 ## Cross-Project Issues
 
-Neon depends on Verovio and uses [our own fork](https://github.com/DDMAL/verovio). It also has a [Rodan wrapper](https://github.com/DDMAL/neon2-wrapper). Issues may appear that require changes in either project, or for the wrapper only appear in that frontend. These issues have the `Verovio-Neon` and `Neon-Wrapper` labels respectively. Unless you're sure that an issue requires work in either of those projects, don't add these labels.
+Neon depends on Verovio and uses [our own fork](https://github.com/DDMAL/verovio). It also has a [Rodan wrapper](https://github.com/DDMAL/neon-wrapper). Issues may appear that require changes in either project, or for the wrapper only appear in that frontend. These issues have the `Verovio-Neon` and `Neon-Wrapper` labels respectively. Unless you're sure that an issue requires work in either of those projects, don't add these labels.
