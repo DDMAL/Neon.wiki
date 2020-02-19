@@ -1,1 +1,1 @@
-&copy; 2018-2019 Distributed Digital Archives and Libraries Lab
+&copy; 2018-2020 Distributed Digital Archives and Libraries Lab

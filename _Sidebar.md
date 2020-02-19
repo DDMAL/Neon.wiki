@@ -1,6 +1,7 @@
 #### [[Home]]
 
 #### General
+* [[Quick Start]]
 * [[Instructions]]
 * [[Overview]]
 * [[Deploying Neon]]
