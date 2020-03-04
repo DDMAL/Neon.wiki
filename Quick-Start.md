@@ -14,6 +14,8 @@ for use. First click "Select a Sample Document" and then choose
 whether to load a single page or a full manuscript.
 Finally a dropdown of options is presented.
 
+![Animation load a sample document](images/Load%20a%20Sample%20Document.gif)
+
 ### Loading a Document
 
 Any documents loaded will not leave your
@@ -37,10 +39,34 @@ process is similar to loading a sample document. Choose
 a single page (uploaded as an MEI file and background) or a
 manuscript (uploaded as a manifest file).
 
+![Load user manuscript from JSON-LD](images/Upload%20Manifest.gif)
+
 ## Using Neon
 
 Once a document is loaded, Neon largely looks the same.
 How to use Neon is covered in [[the main instructions document|Instructions]].
+
+### Basic Tasks
+
+#### Highlighting
+
+![Animation showing how to highlight](images/Change%20Layer.gif)
+
+#### Inserting Notes
+
+![Animation showing how to insert notes in Neon](images/Insert%20Notes.gif)
+
+#### Deleting and Inserting a Clef
+
+![Animation showing how to delete and insert a clef](images/Delete%20and%20Insert%20Clef.gif)
+
+#### Aligning a Staff to the Page
+
+![Animation showing the rotate feature](images/Align%20Staff.gif)
+
+#### Editing Text
+
+![Animation showing text editing in Neon](images/Edit%20Text%20and%20BBox.gif)
 
 ## Saving and Downloading in Neon
 
