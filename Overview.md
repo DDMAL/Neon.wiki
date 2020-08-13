@@ -20,23 +20,18 @@ to automatically install all the dependencies of **Neon**.
 
 **Unless you're developing Neon you shouldn't have to do this.**
 
-But we do include a handy `update-verovio` bash script that will either checkout the latest development commit
-from [our Verovio repository](https://github.com/DDMAL/verovio), build a new `verovio-toolkit.js`, and copy it
-to the right folder for **Neon**. It also supports using a local download of Verovio's source.
-
-By default it will checkout the latest commit into a folder called `verovio-build` and install the toolkit.
-More information is available by running `./update-verovio -h` or `./update-verovio --help`.
-
 Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com).
-Clone from [our Verovio repository](https://github.com/DDMAL/verovio) by running
+Clone from [Verovio](https://github.com/rism-ch/verovio):
 ```
-git clone https://github.com/DDMAL/verovio
+git clone https://github.com/rism-ch/verovio
 ```
 then build using the following commands:
 ```
 cd verovio/emscripten
 ./buildToolkit -x "Gootville,Leipzig,Petaluma" -DHPX
 ```
+The `verovio.js` file should be copied to `verovio-util/`. This contains the bulk of Verovio, along with helper files from Verovio to
+create the standalone toolkit (which is used normally) and the NPM module (which is used in tests).
 
 ### Building Neon
 
@@ -45,6 +40,8 @@ cd verovio/emscripten
 yarn build
 ```
 and if it finishes successfully you're ready to run **Neon**!
+
+Note that this command builds for the local server (that can be run with `yarn start`).
 
 ### Running Neon
 
