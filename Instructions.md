@@ -47,8 +47,8 @@ The display panel consists of various tools and options to aid in visualization,
 * **Display Text BBoxes** - When checked, bounding boxes for text will be
 rendered in the view panel. For more information, see [information on lyrics](#text-viewing-and-editing).
 * **Display Info** - When checked, the Info Box is visible below any panels on the right side of the screen. Otherwise no mouseover info is displayed.
-* **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colors.
-This is based on how elements are grouped in the MEI file. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
+* **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colours.
+This is based on how elements are grouped in the MEI file. The highlight colours will always appear in the same order: pale orange, pale blue, green, yellow, blue, orange, pink. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
 * **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 ## Edit and Insert Modes
