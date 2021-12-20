@@ -133,9 +133,7 @@ The options are specific to what the user is selecting by. In all cases, the sel
         * Clicking the "Split" button begins the process of splitting a staff. Then clicking on the staff where the staff should be split on the y-axis will cause the staff to become two staves where each new staff logically contains the elements on it.
         * The staff can be resized using the black box surrounding the staff. Clicking and dragging on any of the sides will cause the bounding box of the staff to change. The graphic will not be updated until the user releases the button.
     * If two staves are selected that are roughly in the same y-position, the option is given to merge the staves into a single staff containing all the elements previously in the separate staves.
-    * Staff ordering in Neon
-        * Staves are sorted left-to-right and top-to-bottom in terms of the **upper left corner** of the staff line.
-        * If there is no overlapping, the staves are sorted by the `y` axis. If two staves overlap, they are sorted by the `x` axis.
+ 
 * Clef
     * If a single clef is selected, the option is given to change the shape of it to be either a C clef or an F clef. The pitches of the neume components that follow will update automatically.
 
