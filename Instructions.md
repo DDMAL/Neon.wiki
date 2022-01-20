@@ -49,6 +49,7 @@ rendered in the view panel. For more information, see [information on lyrics](#t
 * **Display Info** - When checked, the Info Box is visible below any panels on the right side of the screen. Otherwise no mouseover info is displayed.
 * **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colours.
 This is based on how elements are grouped in the MEI file. The highlight colours will always appear in the same order: pale orange, pale blue, green, yellow, blue, orange, pink. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
+  * There are four basic highlight modes in Neon: highlight by syllable, neume, staff, and layer element, and also a `highlight by selection` mode, which is only available in the `Edit` mode. In the `highlight by layer element` mode, clef, custos, divLine, and accidentals will be highlighted. In the `highlight by selection` mode, the highlight mode will be changed according to the selection mode. In addition, both `select by neume` and `select by neume component` mode will trigger `highlight by neume` mode.
 * **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 ## Edit and Insert Modes
@@ -71,7 +72,7 @@ The edit and insert panels let the user know what mode Neon is in after leaving 
 The insert panel provides access to the various kinds of musical elements that can be inserted into the active page. Clicking on the image of one of these elements will cause Neon to enter insert mode. In insert mode, the selected insert element is inserted where the user clicks on the view panel. The musical elements that can be inserted are grouped into tabs:
 
 * Primitive Elements
-    * Allows insertion of neume components (punctum, virga, inclinatum), clefs (C, F), and custos.
+    * Allows insertion of neume components (punctum, virga, inclinatum), clefs (C, F), custos, accidentals (flat, natural), and divLines.
     * The element is inserted *centered around where the user clicks* and snaps to the nearest pitch position of the system.
     * For clefs, the element is inserted to the nearest line where the user clicks.
 * Groupings
@@ -98,11 +99,13 @@ The edit panel contains buttons to control what to select by. Note that clefs an
 * **Staff** - Select by the `<staff>` tag in MEI.
 * **BBox** - Select by Text Bounding Box, tied to the `<syl>` tag in MEI. 
     * Only visible when `Display Text BBoxes` is checked. See [Text Viewing and Editing](#text-viewing-and-editing)
-
+* **LayerElement** - Select by the `<clef>`, `<custos>`, `<accid>`, and `<divLine>` tag in MEI.
 ### Selecting Elements
 
-Musical elements can be selected in one of four ways: syllable, neume, neume component, or staff. Selected elements are highlighted in red.
+Musical elements can be selected in one of five ways: syllable, neume, neume component, staff, or layer element. Selected elements are highlighted in red.
 Elements can *only* be selected in edit mode.
+
+Tips: Layer elements can also be selected in Select by syllable, neume, or neume component mode.
 
 Whenever any selection is made, [extra actions](#context-options) will appear below the edit panel. A "Delete" button will always appear, which deletes the selected elements. Other actions are made available if they are applicable given the selection made.
 
