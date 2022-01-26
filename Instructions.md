@@ -124,7 +124,6 @@ The options are specific to what the user is selecting by. In all cases, the sel
     * If two or more syllables on the same staff are selected, the option is given to *merge* the neumes in each syllable into an single syllable.
     * If two syllables are selected and the second neume is on the next staff line, the option is to toggle linked syllables. 
 
-        **Notice**: in this case, if one of the syllables is deleted, Neon will not be able to find the precede/following syllable of the remaining syllable.
 * Neume
     * If one neume is selected, the options to change the grouping and ungroup are given.
         * Changing the grouping means changing the contour and number of neume components in the neume to match the selected neume grouping.
