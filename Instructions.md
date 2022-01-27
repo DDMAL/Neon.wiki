@@ -50,7 +50,7 @@ rendered in the view panel. For more information, see [information on lyrics](#t
 * **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colours.
 This is based on how elements are grouped in the MEI file. The highlight colours will always appear in the same order: pale orange, pale blue, green, yellow, blue, orange, pink. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
   * There are four basic highlight modes in Neon: highlight by syllable, neume, staff, and layer element, and also a `highlight by selection` mode, which is only available in the `Edit` mode. In the `highlight by layer element` mode, clef, custos, divLine, and accidentals will be highlighted. In the `highlight by selection` mode, the highlight mode will be changed according to the selection mode. In addition, both `select by neume` and `select by neume component` mode will trigger `highlight by neume` mode.
-* **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 4.0.0 schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
+* **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 5.0.0-dev schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 ## Edit and Insert Modes
 
@@ -105,7 +105,7 @@ The edit panel contains buttons to control what to select by. Note that clefs an
 Musical elements can be selected in one of five ways: syllable, neume, neume component, staff, or layer element. Selected elements are highlighted in red.
 Elements can *only* be selected in edit mode.
 
-Tips: Layer elements can also be selected in Select by syllable, neume, or neume component mode.
+**Tips**: Layer elements can also be selected in Select by syllable, neume, or neume component mode.
 
 Whenever any selection is made, [extra actions](#context-options) will appear below the edit panel. A "Delete" button will always appear, which deletes the selected elements. Other actions are made available if they are applicable given the selection made.
 
@@ -142,7 +142,11 @@ The options are specific to what the user is selecting by. In all cases, the sel
 * Clef
     * If a single clef is selected, the option is given to change the shape of it to be either a C clef or an F clef. The pitches of the neume components that follow will update automatically.
 
-Note that there are no context options for a selected custos.
+* Accid
+    * If a single accid is selected, the option is given to change the shape of it to be either a flat or a natural. 
+
+
+Note that there are no context options for a selected custos or accid.
 
 ### Grouping
 
