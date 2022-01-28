@@ -21,14 +21,19 @@ to automatically install all the dependencies of **Neon**.
 **Unless you're developing Neon you shouldn't have to do this.**
 
 Make sure you have a recent version of [Emscripten](https://github.com/kripken/emscripten) and of [Git](https://git-scm.com).
-Clone from [Verovio](https://github.com/rism-ch/verovio):
+Clone from [Verovio](https://github.com/DDMAL/verovio):
 ```
-git clone https://github.com/rism-ch/verovio
+git clone https://github.com/DDMAL/verovio
+```
+add emcc to the path:
+```
+cd verovio/emscripten/emsdk
+source ./emsdk_env.sh
 ```
 then build using the following commands:
 ```
-cd verovio/emscripten
-./buildToolkit -x "Gootville,Leipzig,Petaluma" -DHPX
+cd ../
+bash testNeon.sh
 ```
 The `verovio.js` file should be copied to `verovio-util/`. This contains the bulk of Verovio, along with helper files from Verovio to
 create the standalone toolkit (which is used normally) and the NPM module (which is used in tests).
