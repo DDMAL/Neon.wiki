@@ -7,6 +7,33 @@ Neon's rendering and editing backbone is [Verovio](https://github.com/DDMAL/vero
 There are two toolkit classes in Verovio, the toolkit (`vrv::Toolkit`) and the editor toolkit (`vrv::EditorToolkit`). The toolkit is the class closest to the frontend and is what is called by both `main.cpp` in the CLI and which is given Javascript bindings by emscripten.
 The editor toolkit adds the experimental editor actions that Neon relies on, and is accessed through the edit function of the regular toolkit (`vrv::Toolkit::Edit`). [[Editor actions|Toolkit-Actions]] are send to the editor toolkit through a JSON object.
 
+## Install Emscripten
+
+Before building Verovio, we need to install emscripten. 
+First, go into the /emscripten folder and get the emsdk repo:
+```
+# Get the emsdk repo
+git clone https://github.com/emscripten-core/emsdk.git
+
+# Enter that directory
+cd emsdk
+```
+Then run the following commands to get the latest tools:
+```
+# Fetch the latest version of the emsdk (not needed the first time you clone)
+git pull
+
+# Download and install the latest SDK tools.
+./emsdk install latest
+
+# Make the "latest" SDK "active" for the current user. (writes .emscripten file)
+./emsdk activate latest
+
+# Activate PATH and other environment variables in the current terminal
+source ./emsdk_env.sh
+```
+**NOTICE**: for `ERROR: emscripten compiler (emcc) not found.`, simply run command `source ./emsdk_env.sh` to activate PATH.
+
 ## Building for size
 
 Verovio is big, especially when built in javascript. There are two things that can reliably minimize the Verovio package: change optimizations and remove features unused in Neon. This means cutting out unused fonts and not building extra loaders for non-MEI formats and replacing the `-O3` optimization in emscripten with `-Os`.
