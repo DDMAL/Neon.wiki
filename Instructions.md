@@ -126,8 +126,10 @@ The options are specific to what the user is selecting by. In all cases, the sel
 
 * Neume
     * If one neume is selected, the options to change the grouping and ungroup are given.
-        * Changing the grouping means changing the contour and number of neume components in the neume to match the selected neume grouping.
+        * Changing the grouping means changing the contour and number of neume components in the neume to match the selected neume grouping.\
+    **Notice:** if the syllable parent of neume is linked to another syllable, the grouping action will automatically untoggle the linked syllable.
         * Ungrouping the neume means to separate the neume components of the neume into separate neumes.
+        * The `Split Neumes` button provides the option to split a neume into two neumes. The beginning neume component of the second neume needs to be indicated by the user.
     * If two or more neumes in the same staff are selected, the option is given to group the neumes into a single syllable.
 * Neume Component
     * If one neume component is selected, the option is given to change the head shape of the neume component to be either a punctum, inclinatum, or virga.
