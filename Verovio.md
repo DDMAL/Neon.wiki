@@ -5,7 +5,7 @@ Neon's rendering and editing backbone is [Verovio](https://github.com/DDMAL/vero
 ## Toolkit and EditorToolkit
 
 There are two toolkit classes in Verovio, the toolkit (`vrv::Toolkit`) and the editor toolkit (`vrv::EditorToolkit`). The toolkit is the class closest to the frontend and is what is called by both `main.cpp` in the CLI and which is given Javascript bindings by emscripten.
-The editor toolkit adds the experimental editor actions that Neon relies on, and is accessed through the edit function of the regular toolkit (`vrv::Toolkit::Edit`). [[Editor actions|Toolkit-Actions]] are send to the editor toolkit through a JSON object.
+The editor toolkit adds the experimental editor actions that Neon relies on, and is accessed through the edit function of the regular toolkit (`vrv::Toolkit::Edit`). [[Editor actions|Toolkit-Actions]] are sent to the editor toolkit through a JSON object.
 
 ## Install Emscripten
 
@@ -34,6 +34,8 @@ source ./emsdk_env.sh
 ```
 **NOTICE**: for `ERROR: emscripten compiler (emcc) not found.`, simply run command `source ./emsdk_env.sh` to activate PATH.
 
+It's advisable to not install emscripten to the system to avoid compatibility issues related to LLVM or node.
+
 ## Building for size
 
 Verovio is big, especially when built in javascript. There are two things that can reliably minimize the Verovio package: change optimizations and remove features unused in Neon. This means cutting out unused fonts and not building extra loaders for non-MEI formats and replacing the `-O3` optimization in emscripten with `-Os`.
@@ -49,12 +51,16 @@ sed -i '' "s/-O3/-Os/" buildToolkit
 
 This can get the size down to 3.9 MB from 6.0 MB.
 
+When generated correctly, files will be written to `/emscripten/build`. `verovio.js` is the basis of the various files created with `setup-verovio`, also using helper files like `verovio-proxy.js` (see below).
+
 ## Notes
 
 ### A note on the Node and Standalone Versions
 
 Because of some issues with webpack (#326) we use a standalone toolkit of Verovio for production. But for testing we use the NPM package in `src/verovio-dev` since it integrates better with Jest.
 Ultimately both versions use the file `verovio-util/verovio.js` which is the raw emscripten output, but with some different helpers added (see `setup-verovio`, which draws from the build file for Verovio).
+
+Running `yarn bundle:dev` or `yarn bundle:pages` after this should generate new resources using the updated version of Verovio for testing.
 
 ### A note on Emscripten PATH variables
 
