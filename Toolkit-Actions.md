@@ -121,7 +121,7 @@ Ungroup allows you to to ungroup a syllable with several neume children into sev
     "action":"ungroup",
     "param": {
         "groupType": "neume or nc",
-        "elementsIds": "Ids"
+        "elementsIds": ["id1", "id2"]
     }
 }
 ```
