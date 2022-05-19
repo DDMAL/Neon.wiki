@@ -193,6 +193,20 @@ A split action splits a staff into two separate staves on a certain x-axis coord
 
 Musical elements on the staff left of the x-coordinate belong to the left staff. Musical elements to the right belong to the right staff.
 
+### Split Neume
+
+TODO: description
+
+```json
+{
+  "action": "splitNeume",
+  "param": {
+    "elementId": "staffId",
+    "ncId": "ncId"
+  }
+}
+```
+
 ### Set Syl Text
 
 This action sets the text of a syl tag in a syllable element. The `elementId` must be the ID of either the `<syl>` itself or the parent syllable element.
