@@ -116,7 +116,7 @@ Group allows you to group neume components into neumes and neumes into syllables
     "action":"group",
     "param": {
         "groupType": "neume or nc",
-        "elementsIds": "Ids"
+        "elementsIds": ["id1", "id2"]
     }
 }
 ```
