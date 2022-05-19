@@ -214,8 +214,7 @@ This will toggle the `ligated` attribute on two `<nc>` elements provided in an a
 {
   "action": "toggleLigature",
   "param": {
-    "elementIds": [ "firstNc", "secondNc" ],
-    "isLigature": "true or false"
+    "elementIds": [ "firstNc", "secondNc" ]
   }
 }
 ```
