@@ -12,6 +12,8 @@ The editor toolkit adds the experimental editor actions that Neon relies on, and
 Before building Verovio, we need to install emscripten. 
 First, go into the /emscripten folder and get the emsdk repo:
 ```
+cd emscripten 
+
 # Get the emsdk repo
 git clone https://github.com/emscripten-core/emsdk.git
 
