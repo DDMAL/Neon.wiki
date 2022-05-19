@@ -83,6 +83,18 @@ If another staff is being inserted, then this is the staff whose attributes (num
     * For "staff", no attributes are currently supported.
     
 
+### Insert to Syllable
+An insert JSON action is formatted as follows:
+```json
+{
+    "action": "insert",
+    "param": {
+        "elementId": "ID"
+    }
+}
+```
+All this requires is the ID of the element to remove.
+
 ### Remove
 
 A remove JSON action is formatted as follows:
