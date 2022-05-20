@@ -47,6 +47,31 @@ Here is what the parameters mean:
 * "lrx": The new **L**ower **R**ight **X** coordinate for the staff/bounding box in SVG units.
 * "lry": The new **L**ower **R**ight **Y** coordinate for the staff/bounding box in SVG units.
 
+
+### Resize Rotate Action
+A resize rotate JSON action is formatted as follows:
+```json
+{
+    "action": "resize",
+    "param": {
+        "elementId": "m-1234-5678",
+        "ulx": 1,
+        "uly": 2,
+        "lrx": 3,
+        "lry": 4,
+        "rotate": 0
+    }
+}
+```
+Here is what the parameters mean:
+
+* "elementId": The unique ID of the element being resized. For staves this id is the id of the stave, for bounding boxes this is the id of the '<syl>'
+* "ulx": The new **U**pper **L**eft **X** coordinate for the staff/bounding box in SVG units.
+* "uly": The new **U**pper **L**eft **Y** coordinate for the staff/bounding box in SVG units.
+* "lrx": The new **L**ower **R**ight **X** coordinate for the staff/bounding box in SVG units.
+* "lry": The new **L**ower **R**ight **Y** coordinate for the staff/bounding box in SVG units.
+
+
 ### Insert
 
 An insert JSON action is formatted as follows:
