@@ -52,9 +52,9 @@ Here is what the parameters mean:
 A resize rotate JSON action is formatted as follows:
 ```json
 {
-    "action": "resize",
+    "action": "resizeRotate",
     "param": {
-        "elementId": "m-1234-5678",
+        "elementId": "staffId",
         "ulx": 1,
         "uly": 2,
         "lrx": 3,
@@ -66,10 +66,11 @@ A resize rotate JSON action is formatted as follows:
 Here is what the parameters mean:
 
 * "elementId": The unique ID of the element being resized. For staves this id is the id of the stave, for bounding boxes this is the id of the '<syl>'
-* "ulx": The new **U**pper **L**eft **X** coordinate for the staff/bounding box in SVG units.
-* "uly": The new **U**pper **L**eft **Y** coordinate for the staff/bounding box in SVG units.
-* "lrx": The new **L**ower **R**ight **X** coordinate for the staff/bounding box in SVG units.
-* "lry": The new **L**ower **R**ight **Y** coordinate for the staff/bounding box in SVG units.
+* "ulx": The new **U**pper **L**eft **X** coordinate for the staff box in SVG units.
+* "uly": The new **U**pper **L**eft **Y** coordinate for the staff box in SVG units.
+* "lrx": The new **L**ower **R**ight **X** coordinate for the staff box in SVG units.
+* "lry": The new **L**ower **R**ight **Y** coordinate for the staff box in SVG units.
+* "rotate": The new rotate of the rect in radians.
 
 
 ### Insert
@@ -112,13 +113,13 @@ If another staff is being inserted, then this is the staff whose attributes (num
 An insert JSON action is formatted as follows:
 ```json
 {
-    "action": "insert",
+    "action": "insertToSyllable",
     "param": {
-        "elementId": "ID"
+        "elementId": "m-1234-5678"
     }
 }
 ```
-All this requires is the ID of the element to remove.
+All this requires is the ID of the element to be inserted into the nearest syllable. The supported elements include divLine and accidentals (Clef coming up).
 
 ### Remove
 
@@ -220,17 +221,17 @@ Musical elements on the staff left of the x-coordinate belong to the left staff.
 
 ### Split Neume
 
-TODO: description
-
+A split neume action splits a neume into two separate neumes on a certain neume component.
 ```json
 {
   "action": "splitNeume",
   "param": {
-    "elementId": "staffId",
+    "elementId": "m-1234-5678",
     "ncId": "ncId"
   }
 }
 ```
+Neume components before the given neume component belong to the former neume. The given neume component and the neume components after it belong to the latter neume.
 
 ### Set Syl Text
 
