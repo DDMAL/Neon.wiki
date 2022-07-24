@@ -15,6 +15,7 @@
 * [[Issues]]
 * [[Toolkit Actions]]
 * [[Verovio]]
+* [[Updating Github Pages|Github Pages]]
 * [[Creating a Release|Releases]]
 
 #### Algorithms
