@@ -18,16 +18,10 @@ Neon can be used as a job in [Rodan](https://ddmal.github.io/Rodan). It cannot b
 
 ## GitHub Pages
 
-Neon can also be built for hosting on GitHub Pages using Jekyll. [Our project page](https://ddmal.github.io/Neon) hosts this deployment of Neon. This is the preferred (and easiest) way to try out Neon.
+Neon can also be built for hosting on GitHub Pages. [Our project page](https://ddmal.github.io/Neon) hosts this deployment of Neon. This is the preferred (and easiest) way to try out Neon.
 Demo manifests for the [Salzinnes Antiphonal manuscript](https://cantus.simssa.ca/manuscript/133/) are available both as single pages and a multi-page manifest including an MEI file for (almost) every page.
 
 User manifests can also be loaded (provided data URIs and absolute URLs are used for resources). These manifests and any modifications made to them can be saved and used on any other computer or server running Neon that supports loading manifests.
-
-### Building a New GitHub Pages Version
-
-The GitHub Pages version uses the material under the `src` and `assets` directories, and uses the `deployment/pages/editor.js` file as an entry point.
-The index page of the site itself is handled in the [neon-index project](https://github.com/JRegimbal/neon-index) with the compiled version copied into the gh-pages branch of this repo.
-To build Neon for GitHub Pages, just run `yarn bundle:pages`. Then copy the folder `dist/Neon-gh` to the `gh-pages` branch.
 
 ## Using Neon Elsewhere
 
