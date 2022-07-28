@@ -1,14 +1,24 @@
 # Updating Github Pages
-## In `develop`
-When running locally _(post v5.X.X)_, [http-server](https://www.npmjs.com/package/http-server) is used as a lightweight static HTTP server to run the Neon web app. The root of the server is located at `deployment/test-server/`. 
+## Architecture
+### In `develop`
+When running locally _(post v5.X.X)_, [http-server](https://www.npmjs.com/package/http-server) is used as a lightweight static HTTP server to run the Neon web app. The root of the server is located at `deployment/server/`. 
 
-`index.html` is served as the default homepage and consequently `{page}.html` contains other pages. Scripts and other required assets are contained in `test-server/Neon-gh/`.
+`index.html` is served as the default homepage and consequently `{page}.html` contains other pages. Scripts and other required assets are contained in `server/Neon-gh/`.
 
-_**NOTE:** `Neon-gh` is built by webpack from typescript files contained outside of `test-server`, therefore it is not included in the repo out-of-the-box. Run installation and build steps._
+_**NOTE:** `Neon-gh` is built by webpack from typescript files contained outside of `server`, so it is built by the developer when needed and as such is in `.gitignore`. [Run build steps](https://github.com/DDMAL/Neon/wiki/Overview)._
 
 The hosted site can be found at `localhost:8080`.
 
-## In `gh-pages`
-Intentionally, the server directory in the `develop` branch is a one-to-one reflection of `gh-pages` used to deploy Github Pages. 
+### In `gh-pages`
+Intentionally, the server directory in the `develop` branch is a one-to-one reflection of `gh-pages`, which is where Github Pages uses to build and deploy.
 
-To update the Neon web app hosted at `https://ddmal.music.mcgill.ca/Neon`, simply cherry pick updated files from `develop`  in `deployment/test-server/` and copy-paste to `gh-pages` branch.
+## Instructions For Updating Neon
+1. From the `develop` branch with the latest updates, `yarn build`.
+2. Copy the `deployment/server/Neon-gh/` directory and store outside of the Neon repository.
+3. In Neon, `git checkout gh-pages`.
+4. Replace the `Neon-gh/` in the root with the new folder.
+5. Commit and push changes.
+
+If developing the index page, make sure to also to update `index.html` and `dashboard.html` in the root of `gh-pages`.
+
+_Note: Several folders/files will carry over to the `gh-pages` branch from the `develop` branch. These are included in the `.gitignore` as not to push redundant files, but makes going from one branch to another easier._
