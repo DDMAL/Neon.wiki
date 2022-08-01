@@ -17,6 +17,7 @@
 * [[Verovio]]
 * [[Updating Github Pages|Github Pages]]
 * [[Creating a Release|Releases]]
+* [[Testing with Cypress]]
 
 #### Algorithms
 * [[Drag Action]]
