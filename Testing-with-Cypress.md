@@ -29,7 +29,9 @@ Cypress tests run automatically when you push to any branch of Neon (excluding t
 
 <br>
 <br>
-You can click on the checkmark / x mark for more details: [Example](https://github.com/DDMAL/Neon/runs/7566557221?check_suite_focus=true)
+You can click on the checkmark / x mark for more details:
+
+Example: https://github.com/DDMAL/Neon/runs/7566557221?check_suite_focus=true
 
 <img width="1772" alt="GitHub Action result" src="https://user-images.githubusercontent.com/40512164/182231826-1008ae86-449a-438b-90e5-55619159b0a7.png">
 
