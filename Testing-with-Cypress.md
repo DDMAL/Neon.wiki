@@ -9,7 +9,7 @@ The Cypress tests can be run with two commands:
 
 **Open Cypress's testing GUI:**
 ```
-yarn cypress:open
+yarn cypress open
 ```
 
 After running the command, a Cypress window should open, and there should be two options. Click on "E2E Testing".
@@ -18,7 +18,7 @@ After running the command, a Cypress window should open, and there should be two
 
 **Run tests on the terminal:**
 ```
-yarn cypress:run
+yarn cypress run
 ```
 
 # Cypress GitHub Action
