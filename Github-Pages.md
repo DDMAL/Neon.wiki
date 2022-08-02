@@ -10,7 +10,7 @@ _**NOTE:** `Neon-gh` is built by webpack from typescript files contained outside
 The hosted site can be found at `localhost:8080`.
 
 ### In `gh-pages`
-Intentionally, the server directory in the `develop` branch is a one-to-one reflection of `gh-pages`, which is where Github Pages uses to build and deploy.
+Intentionally, the server directory in the `develop` branch is a one-to-one reflection of `gh-pages`, which is where Github Pages uses to build and deploy. The difference is that on Github Pages fetching resources points to `{hostname}/` not `{{hostname}/Neon/`, so the asset location has be changed to `/Neon/Neon-gh/`.
 
 ## Instructions For Updating Neon
 1. From the `develop` branch with the latest updates, `yarn bundle:pages`.
