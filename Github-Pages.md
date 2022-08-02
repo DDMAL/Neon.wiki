@@ -13,8 +13,8 @@ The hosted site can be found at `localhost:8080`.
 Intentionally, the server directory in the `develop` branch is a one-to-one reflection of `gh-pages`, which is where Github Pages uses to build and deploy.
 
 ## Instructions For Updating Neon
-1. From the `develop` branch with the latest updates, `yarn build`.
-2. Copy the `deployment/server/Neon-gh/` directory and store outside of the Neon repository.
+1. From the `develop` branch with the latest updates, `yarn bundle:pages`.
+2. Copy the `dist/Neon/Neon-gh/` directory and store outside of the Neon repository.
 3. In Neon, `git checkout gh-pages`.
 4. Replace the `Neon-gh/` in the root with the new folder.
 5. Commit and push changes.
