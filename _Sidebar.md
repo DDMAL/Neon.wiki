@@ -5,6 +5,7 @@
 * [[Instructions]]
 * [[Overview]]
 * [[Deploying Neon]]
+* [[FAQ]]
 
 #### Information
 * [[MEI Validation]]
