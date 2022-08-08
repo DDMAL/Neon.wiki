@@ -2,14 +2,17 @@
 
 For end-to-end testing, Neon uses the testing framework [Cypress](https://www.cypress.io). It offers a nice GUI and many debugging tools for UI-related issues. Cypress has extensive documentation and examples for all its functionality. [Check them out!](https://docs.cypress.io)
 
-Testing is currently being developed on the [`cypress-fix`](https://github.com/DDMAL/Neon/tree/cypress-fix) branch.
-Remember to run `yarn install` to ensure that Cypress has been installed.
+## Before Running Tests
+- Make sure you have Cypress installed, with `yarn install`.
+- Build your changes before testing, with `yarn build`.
+- Run the server in the background with `yarn start`.
 
+## Running Cypress
 The Cypress tests can be run with two commands:
 
 **Open Cypress's testing GUI:**
 ```
-yarn cypress open
+yarn test
 ```
 
 After running the command, a Cypress window should open, and there should be two options. Click on "E2E Testing".
@@ -18,7 +21,7 @@ After running the command, a Cypress window should open, and there should be two
 
 **Run tests on the terminal:**
 ```
-yarn cypress run
+yarn cypress run --browser chrome
 ```
 
 # Cypress GitHub Action
