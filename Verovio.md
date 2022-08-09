@@ -20,16 +20,20 @@ git clone https://github.com/emscripten-core/emsdk.git
 # Enter that directory
 cd emsdk
 ```
+
 Then run the following commands to get the latest tools:
+
+**Warning: As of August 9th, 2022, [the latest version of emsdk, 3.1.18, has a fatal error](https://github.com/emscripten-core/emscripten/issues/17594). We therefore currently use emsdk 3.1.17**.
+
 ```
 # Fetch the latest version of the emsdk (not needed the first time you clone)
 git pull
 
 # Download and install the latest SDK tools.
-./emsdk install latest
+./emsdk install 3.1.17
 
 # Make the "latest" SDK "active" for the current user. (writes .emscripten file)
-./emsdk activate latest
+./emsdk activate 3.1.17
 
 # Activate PATH and other environment variables in the current terminal
 source ./emsdk_env.sh
