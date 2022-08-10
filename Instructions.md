@@ -38,9 +38,9 @@ below the display panel. This will provide the pitch of the element, if applicab
 
 The display panel consists of various tools and options to aid in visualization, as well as a report on the status of the MEI file of the *active* page. The active page is whatever page occupies most of the view panel in multi-page mode. In single-page mode, it is always the one page.
 
-* **Zoom Slider** - The zoom slider allows the user to scale the image between 25% and 400% its original size. There is also a zoom button that resets the zoom to 100% and snaps the image to center.
+* **Zoom Slider** - The zoom slider allows the user to scale the image between 25% and 400% its original size. The button with the circling arrow resets the zoom to 100% and snaps the image to centre and the button with a square frame sets to zoom to 180, which shows the full width of the folio image.
     * *The zoom slider is only present in single-page mode.*
-* **Opacity Sliders** - Two opacity sliders are present to control to opacity of the background image(s) and the rendered MEI file(s). Opacity ranges from 0% to 100% and the buttons reset opacity to 100% for their respective slider.
+* **Opacity Sliders** - Two opacity sliders are present to control to opacity of the background image(s) and the rendered MEI file(s). Opacity ranges from 0% to 100%. The buttons with an eye toggle between 0% and 100% opacity for their respective slider. 
     * The "Glyph Opacity" button and slider control the opacity of the rendered MEI.
     * The "Image Opacity" button and slider control the opacity of the background image(s).
 * **Display Text** - When checked, lyrics from the MEI file are rendered (if available). For more information, see [information on lyrics](#text-viewing-and-editing).
@@ -49,30 +49,21 @@ rendered in the view panel. For more information, see [information on lyrics](#t
 * **Display Info** - When checked, the Info Box is visible below any panels on the right side of the screen. Otherwise no mouseover info is displayed.
 * **Highlight** - A dropdown menu allowing the user to highlight different musical elements in different colours.
 This is based on how elements are grouped in the MEI file. The highlight colours will always appear in the same order: pale orange, pale blue, green, yellow, blue, orange, pink. While looking pretty and helping distinguish the MEI from the background, it is also extremely useful for verifying that each element is logically part of the correct system, grouping, etc.
-  * There are four basic highlight modes in Neon: highlight by syllable, neume, staff, and layer element, and also a `highlight by selection` mode, which is only available in the `Edit` mode. In the `highlight by layer element` mode, clef, custos, divLine, and accidentals will be highlighted. In the `highlight by selection` mode, the highlight mode will be changed according to the selection mode. In addition, both `select by neume` and `select by neume component` mode will trigger `highlight by neume` mode.
+  * There are four basic highlight modes in Neon: highlight by syllable, neume, staff, and layer element, and also a `highlight by selection` mode, which is only available in the `Edit` mode. In the `highlight by layer element` mode, clefs, custodes, divisiones, and accidentals will be highlighted. In the `highlight by selection` mode, the highlight mode will be changed according to the selection mode. Note that both `select by neume` and `select by neume component` mode will trigger `highlight by neume` mode.
 * **MEI Validation** - If the active page has an associated MEI file, [xml.js](https://github.com/kripken/xml.js) is used to validate the loaded MEI file against the MEI 5.0.0-dev schema. If validation fails, clicking on "INVALID" will download a log of the errors found in the file.
 
 ## Edit and Insert Modes
 
-Edit mode can be entered from viewer mode by clicking the "Edit Mode" button in the upper left corner of the screen. This will result in a few immediate changes:
-
-* Two new panels &mdash; the insert panel and the edit panel &mdash; appear below the display panel.
-* The "Edit Mode" button is replaced by a "File" dropdown menu with various options.
-    * See [the File Menu Actions section](#file-menu-actions) for more information.
-
-These layout changes will remain the same in both edit mode and insert mode.
-After leaving viewer mode, it cannot be re-entered without reloading Neon. All the features of viewer mode remain present.
-
 ### Differentiating Edit and Insert Modes
 
-The edit and insert panels let the user know what mode Neon is in after leaving viewer mode. In edit mode, the heading of the edit panel is tinted red and the text is bolded. In insert mode, the heading of the insert panel is tinted red and the text is bolded.
+The edit and insert panels let the user know what mode Neon is in after leaving viewer mode. In edit mode, the heading of the edit panel is tinted blue and the text is underlined. In insert mode, the heading of the insert panel is tinted blue and the text is underlined.
 
 ### Insert Panel
 
 The insert panel provides access to the various kinds of musical elements that can be inserted into the active page. Clicking on the image of one of these elements will cause Neon to enter insert mode. In insert mode, the selected insert element is inserted where the user clicks on the view panel. The musical elements that can be inserted are grouped into tabs:
 
 * Primitive Elements
-    * Allows insertion of neume components (punctum, virga, inclinatum), clefs (C, F), custos, accidentals (flat, natural), and divLines.
+    * Allows insertion of neume components (punctum, virga, reversed virga, inclinatum, liquescents), clefs (C, F), custodes, accidentals (flat, natural), and divisiones.
     * The element is inserted *centered around where the user clicks* and snaps to the nearest pitch position of the system.
     * For clefs, the element is inserted to the nearest line where the user clicks.
 * Groupings
@@ -91,7 +82,7 @@ Every type of insert action *except system* will not cause Neon to exit insert m
 
 ### Edit Panel
 
-The edit panel contains buttons to control what to select by. Note that clefs and custos can be selected when selecting by syllable, neume, or neume component. For more information on selecting, see [the selection section](#selecting-elements).
+The edit panel contains buttons to control what to select by. Note that clefs, custodes, accidentals and divisiones can be selected when selecting by syllable, neume, or neume component. For more information on selecting, see [the selection section](#selecting-elements).
 
 * **Syllable** - Select by the `<syllable>` tag in MEI.
 * **Neume** - Select by the `<neume>` tag in MEI.
@@ -121,34 +112,39 @@ The options are specific to what the user is selecting by. In all cases, the sel
 
 * Syllable
     * If one syllable is selected, the option is given to *ungroup* such that each neume in the syllable becomes its own syllable in the staff.
-    * If two or more syllables on the same staff are selected, the option is given to *merge* the neumes in each syllable into an single syllable.
-    * If two syllables are selected and the second neume is on the next staff line, the option is to toggle linked syllables. 
+    * If one syllable is selected, the option is also given to reassociate to nearest staff, which applies if a syllable or layer element is mistakenly assigned to the wrong staff.
+    * If two or more syllables on the same staff are selected, the option is given to *merge* the neumes in each syllable into a single syllable.
+    * If two syllables are selected and the second neume is on the next staff line, the option is given to toggle linked syllables. 
 
 * Neume
     * If one neume is selected, the options to change the grouping and ungroup are given.
         * Changing the grouping means changing the contour and number of neume components in the neume to match the selected neume grouping.\
     **Notice:** if the syllable parent of neume is linked to another syllable, the grouping action will automatically untoggle the linked syllable.
         * Ungrouping the neume means to separate the neume components of the neume into separate neumes.
-        * The `Split Neumes` button provides the option to split a neume into two neumes. The beginning neume component of the second neume needs to be indicated by the user.
+        * The `Split Neumes` button provides the option to split a neume into two neumes. The user indicates where the split should happen by clicking on the first neume component of the desired second neume.
     * If two or more neumes in the same staff are selected, the option is given to group the neumes into a single syllable.
+
 * Neume Component
-    * If one neume component is selected, the option is given to change the head shape of the neume component to be either a punctum, inclinatum, or virga.
-    * If two neume components are selected that are part of the same neume *and* the second neume component is of a lower pitch than the first, the option is given to toggle the components being a ligature.
+    * If one neume component is selected, the option is given to change the head shape of the neume component to be a punctum, virga (tail on the right), reversed virga (tail on the left), liquescent A (tails pointing upwards), liquescent B (tails pointing downwards), or inclinatum.
+    * If two neume components are selected that are part of the same neume *and* the second neume component is of a lower pitch than the first, the option is given to toggle the components into a ligature. Inversely, if a ligature is selected, the option is given to toggle it into its starting and ending pitches, which will take the form of puncta.
     * If two or more neume components are selected that are part of the same syllable, the option is given to group the neume components into a single neume.
+
 * Staff
     * If a single staff is selected, the option is given to split the staff into two staves and to resize the staff.
         * Clicking the "Split" button begins the process of splitting a staff. Then clicking on the staff where the staff should be split on the y-axis will cause the staff to become two staves where each new staff logically contains the elements on it.
-        * The staff can be resized using the black box surrounding the staff. Clicking and dragging on any of the sides will cause the bounding box of the staff to change. The graphic will not be updated until the user releases the button.
+        * The staff can be resized using the blue circles and diamonds surrounding it. Clicking and dragging on any of the sides will cause the bounding box of the staff to change. Clicking and dragging on the diamonds will cause the staff to tilt up or down. The graphic will not be updated until the user releases the button.
     * If two staves are selected that are roughly in the same y-position, the option is given to merge the staves into a single staff containing all the elements previously in the separate staves.
  
 * Clef
     * If a single clef is selected, the option is given to change the shape of it to be either a C clef or an F clef. The pitches of the neume components that follow will update automatically.
 
-* Accid
-    * If a single accid is selected, the option is given to change the shape of it to be either a flat or a natural. 
+* Accidental
+    * If a single accidental is selected, the option is given to change the shape of it to be either a flat or a natural. 
+* Layer element
+    * If a divisio, clef, or accidental is selected, the option is given to "Insert to nearest syllable". The layer element becomes a child of the nearest <syllable>.
 
 
-Note that there are no context options for a selected custos or accid.
+Note that there are no context options for a selected custos.
 
 ### Grouping
 
@@ -158,14 +154,15 @@ Staff > Layer > Syllable > Neume > Neume Component
 ```
 Elements can be grouped generally speaking if the following requirements are satisfied:
 
-* The elements are of the same type (e.g. all the elements are neumes); and
-* The parent element of the parent element of the elements is the same element (e.g. the elements are neumes and are in the same layer).
+* The elements are of the same type (e.g. all the elements are neumes); 
+* The parent element of the parent element of the elements is the same element (e.g. the elements are neumes and are in the same layer); and
+* The elements are not already grouped.
 
 These requirements exist to ensure there are no assumptions made in Neon about how the user wants the resulting group to be. For example if two neume components in two different syllables were grouped, it would be ambiguous if the new neume should be part of the first syllable, the second syllable, or a new third syllable. If the neume components were part of the same syllable, as is required by Neon, this ambiguity is avoided.
 
 ## Notifications
 
-Notifications may sometimes appear in the upper left corner of the screen. They will give the user information on if the user is in insert mode or regular edit mode. It will also notify the user about the results of actions performed (see below). Notifications will disappear after 5 seconds or immediately if clicked by the user.
+Notifications may sometimes appear in the upper left corner of the screen. These are colour-coded: green for a successful action, red for a failed action, yellow for an error warning, and blue for an instruction to the user. Notifications will disappear after 5 seconds or immediately if clicked by the user.
 
 ## Text Viewing and Editing
 
