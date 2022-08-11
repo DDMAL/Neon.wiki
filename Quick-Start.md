@@ -1,5 +1,5 @@
 # Quick Start
-![giphy](https://media.giphy.com/media/LlWDPMOUJkHCupSec0/giphy.gif)
+
 The fastest way to get started is with the [demo version](https://ddmal.music.mcgill.ca/Neon). This is a full version of Neon, but
 it is hosted statically so your files are only saved locally to
 your browser or disk.
