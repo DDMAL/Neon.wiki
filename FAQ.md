@@ -14,3 +14,6 @@ To get emscripten up and running, run the following commands:
 source ./emsdk_env.sh
 ```
 instead of the normal `./emsdk install latest`.
+
+### Why is "external 'd3'" causing issues?
+In Neon, we use d3 for various actions. The d3 dependency is listed as 'external' in the webpack build process, and also imported as a script in the html files. [WIP]
