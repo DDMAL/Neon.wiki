@@ -176,13 +176,13 @@ While in edit mode, you can edit text by clicking on it. A box will appear to ty
 
 ### Bounding Boxes
 
-By clicking `Display Text BBoxes` in the display panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. 
+By clicking `Display Text BBoxes` in the display panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. The colour of each syllable matches that of its associated bounding box. 
 
 While displaying the bounding boxes and in edit mode, you can click the `BBox` button in the Edit Panel. The bounding boxes have many of the same editing features as the neumes and staves. These include:
 
-* Clicking to select a bounding box. This will highlight it and any neume associated with it in red
-* Clicking and dragging the bounding box to a new location. This works in exactly the same way as with neumes and staves
-* Resizing the bounding box. This works in the same way as resizing staves: when you select a bounding box, a black rectangle will appear surrounding it. Click and drag the edges of this rectangle to resize the bounding box.
+* Clicking to select a bounding box. This will highlight it and any neume associated with it in red.
+* Clicking and dragging the bounding box to a new location. This works in exactly the same way as with neumes and staves.
+* Resizing the bounding box. This works in the same way as resizing staves: when you select a bounding box, blue circles will appear surrounding it. Click and drag those blue circles to resize the bounding box.
 * Selecting multiple bounding boxes by clicking at some point in the background and dragging to draw a box around the bounding boxes to select. When selecting multiple bounding boxes you can move them but not resize them.
 
 #### Bounding boxes and grouping/ungrouping
@@ -204,7 +204,7 @@ Instead, you should use the dragging, resizing, and grouping functions. Here are
 
 ## File Menu Actions
 
-* **Save** - Save the changes made so far. This first attempts to update the MEI files from the server it fetched them from. If this fails, it will track the changes of the file locally. For more information, see [[the page on Neon manifests|Neon Manifest]].
+* **Save** - Saves the changes made so far. This first attempts to update the MEI files from the server it fetched them from. If this fails, it will track the changes of the file locally. For more information, see [[the page on Neon manifests|Neon Manifest]].
 * **Save and Export File** - Saves the changes made so far and downloads a Neon manifest file reflecting all the changes made.
 * **Download MEI** - Downloads the MEI file for the active page.
-* **Revert** Revert to the originally uploaded file, discarding any changes. The page will automatically refresh.
+* **Revert** - Revert to the originally uploaded file, discarding any changes. The page will automatically refresh.
