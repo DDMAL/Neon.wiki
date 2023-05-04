@@ -3,7 +3,7 @@
 #### General
 * [[Quick Start]]
 * [[Instructions]]
-* [[Set up Neon & Verovio Locally]]
+* [[Dev: Set up Neon and Verovio Locally]]
 * [[Deploying Neon]]
 * [[FAQ]]
 
