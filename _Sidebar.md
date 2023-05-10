@@ -1,7 +1,7 @@
 #### [[Home]]
 
 #### General
-* [[Quick Start]]
+* [[Quick Start (new)]]
 * [[Instructions]]
 * [[Dev: Set up Neon and Verovio Locally]]
 * [[Deploying Neon]]
