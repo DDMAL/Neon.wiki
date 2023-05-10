@@ -4,6 +4,8 @@ The fastest way to get started is with the [demo version](https://ddmal.music.mc
 
 On this page, you'll find summarized instructions on getting started with Neon. A detailed step-by-step video tutorial how to get started can be found here: [Neon Tutorial Video - Part 1](bit.ly/neontutorial_part1). 
 
+(For an old version quick start, please refer to [this page](https://github.com/DDMAL/Neon/wiki/Quick-Start))
+
 ## The Demo Launch Page
 
 The launch page contains information about Neon and its creators. Click on "Get Started!" to access your files and upload new ones.
