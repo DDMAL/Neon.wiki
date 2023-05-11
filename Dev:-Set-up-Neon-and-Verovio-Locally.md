@@ -30,6 +30,31 @@ add emcc to the path:
 cd verovio/emscripten/emsdk
 source ./emsdk_env.sh
 ```
+
+If you are running verovio for the first time, install emsdk first:
+```
+cd verovio/emscripten
+
+# Get the emsdk repo
+git clone https://github.com/emscripten-core/emsdk.git
+
+# Enter that directory
+cd emsdk
+
+# Fetch the latest version of the emsdk (not needed the first time you clone)
+git pull
+
+# Download and install the latest SDK tools.
+./emsdk install latest
+
+# Make the "latest" SDK "active" for the current user. (writes .emscripten file)
+./emsdk activate latest
+
+# Activate PATH and other environment variables in the current terminal
+source ./emsdk_env.sh
+```
+For more instructions, check [this link](https://emscripten.org/docs/getting_started/downloads.html#installation-instructions-using-the-emsdk-recommended).
+
 then build using the following commands:
 ```
 cd ../
@@ -67,7 +92,7 @@ Here is a brief overview of how to get started using **Neon**.
 * To delete an uploaded score, click on the blue X next to the name.
 * To upload a score, locate the *score upload* section at the bottom of the page. Then select an MEI file and a source image, and click *Upload*.
     * As of now, only PNG files are supported for the source image.
-    * **Neon** is tested using MEI 4, and may not work for previous standards or non-standard MEI files.
+    * **Neon** is tested using MEI 5.0.0-dev, and may not work for previous standards or non-standard MEI files.
 
 #### A note on facsimiles
 
