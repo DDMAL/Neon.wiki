@@ -209,6 +209,38 @@ Instead, you should use the dragging, resizing, and grouping functions. Here are
 * If a piece of text doesn't have a bounding box, find the bounding box that is associated with the neumes associated with that piece of text and drag/resize it to the correct position.
 * If there are more actual syllables in the text than bounding boxes, then ungroup the appropriate syllable and drag/resize the newly created bounding box to the piece of text.
 
+## Keyboard shortcuts
+
+There are several keyboard shortcuts that make Neon use more efficient. Those can be found under "Hotkeys", in the "Help" dropdown menu. They are also detailed here:
+
+### Display
+
+`shift`+`+` = Zoom in
+
+`shift`+`-` = Zoom out
+
+`0` = Zoom reset
+
+`h` = Hide glyphs (Glyph opacity becomes 0)
+
+### Edit
+
+`Ctrl`+`z` or `⌘`+`z` = Undo
+
+`Ctrl`+`shift`+`z` or `⌘`+`shift`+`z` = Redo
+
+`q/w/e/r/t/y` = Highlight by staff/syllable/neume/layer element/current selection/off
+
+`1/2/3/4` = Select by syllable/neume/neume component/layer element
+
+`shift`+`number` = Begin Insert for the *nth* option in the selected tab
+
+### Other
+
+`s` = Save file
+
+`Esc` = Return to Edit Mode
+
 ## File Menu Actions
 
 * **Save** - Saves the changes made so far. This first attempts to update the MEI files from the server it fetched them from. If this fails, it will track the changes of the file locally. For more information, see [[the page on Neon manifests|Neon Manifest]].
