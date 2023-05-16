@@ -55,9 +55,40 @@ source ./emsdk_env.sh
 ```
 For more instructions, check [this link](https://emscripten.org/docs/getting_started/downloads.html#installation-instructions-using-the-emsdk-recommended).
 
+Add this script as `<path to verovio>/emscripten/testNeon.sh` (e.g.: `/Users/softcat/verovio/emscripten/testNeon.sh`
+```
+#!/bin/bash
+
+# This is a little script that compiles verovio using buildToolkit
+# and moves the output, verovio.js, into Neon/verovio-util.
+# It then starts up a local instance of Neon using yarn so the
+# developer can see the changes as soon as possible.
+# Please change [location_of_your_Neon] with the actual path.
+# For example: ~/Desktop/DDMAL
+
+
+# Builds verovio for Neon
+./buildToolkit -x "Gootville,Petaluma" -DHPX
+
+cd build
+
+# Moves the needed verovio.js into Neon
+cp verovio.js verovio_new.js
+
+mv verovio_new.js $1/verovio-util
+
+cd $1/verovio-util
+
+rm verovio.js; mv verovio_new.js verovio.js
+
+# Runs Neon
+yarn build && yarn start
+```
+
+`cd` to `<path to verovio>/emscripten`
+
 then build with neon path as a command line argument:
 ```
-cd ../
 bash testNeon.sh <path-to-Neon>
 ```
 
