@@ -55,11 +55,12 @@ source ./emsdk_env.sh
 ```
 For more instructions, check [this link](https://emscripten.org/docs/getting_started/downloads.html#installation-instructions-using-the-emsdk-recommended).
 
-then build using the following commands:
+then build with neon path as a command line argument:
 ```
 cd ../
-bash testNeon.sh
+bash testNeon.sh <path-to-Neon>
 ```
+
 The `verovio.js` file should be copied to `verovio-util/`. This contains the bulk of Verovio, along with helper files from Verovio to
 create the standalone toolkit (which is used normally) and the NPM module (which is used in tests).
 
