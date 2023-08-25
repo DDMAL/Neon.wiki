@@ -14,6 +14,7 @@
 
 #### Development
 * [[Issues]]
+* [[Dashboard]]
 * [[Toolkit Actions]]
 * [[Verovio]]
 * [[Updating Github Pages|Github Pages]]
