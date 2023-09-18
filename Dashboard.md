@@ -25,25 +25,27 @@ A Manuscript is a file that contains a multi-page manuscript.
 # Reference
 ## FileSystem (model)
 ```
-interface IEntry {
+export interface IEntry {
   name: string;
   type: EntryType;
-  content: IEntry[] | string;
+  id: string;
+  children: IEntry[];
   metadata: { [key: string]: unknown };
 }
 
-interface IFolder extends IEntry {
+export interface IFolder extends IEntry {
   type: EntryType.Folder;
-  content: IEntry[];
+  id: string;
+  children: IEntry[];
 }
 
-interface IFile extends IEntry {
+export interface IFile extends IEntry {
   type: EntryType.File
-  content: string;
+  id: string;
 }
 ```
 Notes: 
-- The unique identifier for an entry depends on the type (file or folder). As a file can be renamed but still point to same uploaded resource, the name is mutable and the content is a string id for the resource. A folder is identified by the the name field, and the content field is an array of its entry contents.
+- The unique identifier for an entry is a generated uuid.
 - The metadata field contains any number of key-value pairs. A few of the current reserved keys are:
  - "type": "folio" or "manuscript"
  - "document": "sample". if present, indicates that the file is a non-user uploaded resource and how to open it in `openFile()` and `openEditorTab()`
