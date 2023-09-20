@@ -8,19 +8,19 @@ It can be broken down into the
 
 ## Naming schema
 ### View
-A Tile refers to the HMTLDivElement in the _view_ that corresponds to an entry that the user can interact with (via opening, drag and dropping into a folder, right click, etc).
+A `Tile` refers to the `HTMLDivElement` in the _view_ that corresponds to an entry that the user can interact with (via opening, drag and dropping into a folder, right click, etc).
 
 ### Model
 
-An Entry is referring to a file or folder in __model__.
+An `Entry` is referring to a file or folder in __model__.
 
-A File is an uploaded resource meant to be opened in the Neon Editor.
+A `File` is an uploaded resource meant to be opened in the Neon Editor.
 
-A Folder is a folder in the dashboard file system that can contain other entries.
+A `Folder` is a folder in the dashboard file system that can contain other entries.
 
-A Folio is a file that contains single page folio.
+A `Folio` is a file that contains single page folio.
 
-A Manuscript is a file that contains a multi-page manuscript.
+A `Manuscript` is a file that contains a multi-page manuscript.
 
 # Reference
 ## FileSystem (model)
