@@ -1,5 +1,3 @@
-# Neon: A Brief Introduction
-
 ## Setup
 
 Get the latest version of **Neon** by cloning the repository.
@@ -83,6 +81,11 @@ rm verovio.js; mv verovio_new.js verovio.js
 
 # Runs Neon
 yarn build && yarn start
+```
+
+add the file to `.git/info/exclude`:
+```
+echo "emscripten/testNeon.sh" >> .git/info/exclude
 ```
 
 `cd` to `<path to verovio>/emscripten`
