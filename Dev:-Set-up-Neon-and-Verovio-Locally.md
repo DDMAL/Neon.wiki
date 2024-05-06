@@ -43,10 +43,10 @@ cd emsdk
 git pull
 
 # Download and install the latest SDK tools.
-./emsdk install latest
+./emsdk install 3.1.47
 
 # Make the "latest" SDK "active" for the current user. (writes .emscripten file)
-./emsdk activate latest
+./emsdk activate 3.1.47
 
 # Activate PATH and other environment variables in the current terminal
 source ./emsdk_env.sh
