@@ -5,7 +5,7 @@ If verovio or Neon changes are not reflecting when testing locally, most likely 
 
 ### Why is emscripten/emsdk/emcc not working?
 
-As of May 15, 2024, this may have to do with emsdk version.
+As of May 15th, 2024, this may have to do with emsdk version.
 
 To get emscripten up and running, run the following commands:
 
