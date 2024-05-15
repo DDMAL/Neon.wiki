@@ -17,6 +17,7 @@
 * [[Dashboard]]
 * [[Toolkit Actions]]
 * [[Verovio]]
+* [[Neon‐Verovio File Conversion]]
 * [[Updating Github Pages|Github Pages]]
 * [[Creating a Release|Releases]]
 * [[Testing with Cypress]]
