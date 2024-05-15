@@ -88,6 +88,11 @@ add the file to `.git/info/exclude`:
 echo "emscripten/testNeon.sh" >> .git/info/exclude
 ```
 
+You may also need to add the folder `emscription/emsdk` to `.git/info/exclude`:
+```
+echo "emscripten/emsdk" >> .git/info/exclude
+```
+
 `cd` to `<path to verovio>/emscripten`
 
 then build with neon path as a command line argument:
