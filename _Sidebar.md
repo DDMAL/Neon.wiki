@@ -3,8 +3,6 @@
 #### General
 * [[Quick Start (new)]]
 * [[Instructions]]
-* [[Dev: Set up Neon and Verovio Locally]]
-* [[Deploying Neon]]
 * [[FAQ]]
 
 #### Information
@@ -13,6 +11,8 @@
 * [[Staff and System Begin Formats]]
 
 #### Development
+* [[Dev: Set up Neon and Verovio Locally]]
+* [[Deploying Neon]]
 * [[Issues]]
 * [[Dashboard]]
 * [[Toolkit Actions]]
