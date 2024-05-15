@@ -1,7 +1,7 @@
 Neon uses Verovio for rendering and editing. For Verovio to work with Neon, we need to convert the MEI files input to Neon to a structure that Verovio uses. This requires 2 conversions:
 
-1. `Neon MEI` to `Verovio score-based structure`
-2. `Verovio score-based structure` to `Verovio page-based structure`
+1. `Neon MEI` to `Verovio score-based structure` (in Neon `ConvertMei.ts`)
+2. `Verovio score-based structure` to `Verovio page-based structure` (inside Verovio)
 
 ## Neon MEI to Verovio score-based structure
 In `Neon MEI`, the `mdiv` element structure is:
