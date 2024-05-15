@@ -19,6 +19,11 @@ Intentionally, the server directory in the `develop` branch is a one-to-one refl
 4. Replace the `Neon-gh/` in the root with the new folder.
 5. Commit and push changes.
 
-If developing the index page, make sure to also to update `index.html` and `dashboard.html` in the root of `gh-pages`.
+If developing the index page, the dashboard page, or the sample files, make sure to also to update 
+- `index.html`
+- `dashboard.html`
+- `css/*.css`
+- `samples/`
+in the root of `gh-pages`.
 
 _Note: Several folders/files will carry over to the `gh-pages` branch from the `develop` branch. These are included in the `.gitignore` as not to push redundant files, but makes going from one branch to another easier._
