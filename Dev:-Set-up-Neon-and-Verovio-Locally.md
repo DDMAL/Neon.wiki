@@ -58,7 +58,7 @@ Add this script as `<path to verovio>/emscripten/testNeon.sh` (e.g.: `/Users/sof
 #!/bin/bash
 
 # This is a little script that compiles verovio using buildToolkit
-# and moves the output, verovio.js, into Neon/verovio-util.
+# and moves the output, verovio-toolkit-wasm.js, into Neon/assets/js/.
 # It then starts up a local instance of Neon using yarn so the
 # developer can see the changes as soon as possible.
 # Please change [location_of_your_Neon] with the actual path.
@@ -66,20 +66,21 @@ Add this script as `<path to verovio>/emscripten/testNeon.sh` (e.g.: `/Users/sof
 
 
 # Builds verovio for Neon
-./buildToolkit -x "Gootville,Petaluma" -DHPX
+./buildToolkit -x "Gootville,Petaluma" -DHPX -w
 
 cd build
 
 # Moves the needed verovio.js into Neon
-cp verovio.js verovio_new.js
+cp verovio-toolkit-wasm.js verovio_new.js
 
-mv verovio_new.js $1/verovio-util
+mv verovio_new.js /Users/yinan/Projects/Neon/assets/js/
 
-cd $1/verovio-util
+cd /Users/yinan/Projects/Neon/assets/js/
 
-rm verovio.js; mv verovio_new.js verovio.js
+rm verovio-toolkit-wasm.js; mv verovio_new.js verovio-toolkit-wasm.js
 
 # Runs Neon
+yarn cache clean
 yarn build && yarn start
 ```
 
