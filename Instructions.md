@@ -12,15 +12,15 @@ Neon gets the information it needs using a [[Neon Manifest|Neon Manifest]]. Typi
 
 This page contains instructions on how to use Neon's tools. Detailed video instructions for each step of the correction process can be found here:
 
-[Neon tutorial - Display options](bit.ly/neontutorial_part1)
+[Neon tutorial - Display options](https://www.youtube.com/watch?v=3IrCnsg35rs&ab_channel=Genevi%C3%A8veGates-Panneton)
 
-[Neon tutorial - Editing staves](bit.ly/neontutorial_part2)
+[Neon tutorial - Editing staves](https://www.youtube.com/watch?v=Tuj8IEknHDs&ab_channel=Genevi%C3%A8veGates-Panneton)
 
-[Neon tutorial - Editing neumes](bit.ly/neontutorial_part3)
+[Neon tutorial - Editing neumes](https://www.youtube.com/watch?v=8E7j9fhbZcA&ab_channel=Genevi%C3%A8veGates-Panneton)
 
-[Neon tutorial - Editing syllables](bit.ly/neontutorial_part4)
+[Neon tutorial - Editing syllables](https://www.youtube.com/watch?v=6FF4uppY7Ho&ab_channel=Genevi%C3%A8veGates-Panneton)
 
-[Neon tutorial - Bonus tips'n'tricks](bit.ly/neontutorial_part5)
+[Neon tutorial - Bonus tips'n'tricks](https://www.youtube.com/watch?v=prgrYRdf2rI&ab_channel=Genevi%C3%A8veGates-Panneton)
 
 ## Viewing and display options
 
