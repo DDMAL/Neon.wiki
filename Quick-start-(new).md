@@ -2,7 +2,7 @@
 
 The fastest way to get started is with the [demo version](https://ddmal.music.mcgill.ca/Neon). This is a full version of Neon, but it is hosted statically so your files are only saved locally to your browser or disk. Exactly what this means is explained later.
 
-On this page, you'll find summarized instructions on getting started with Neon. A detailed step-by-step video tutorial how to get started can be found here: [Neon Tutorial Video - Part 1](bit.ly/neontutorial_part1). 
+On this page, you'll find summarized instructions on getting started with Neon. A detailed step-by-step video tutorial how to get started can be found here: [Neon Tutorial Video - Part 1](https://www.youtube.com/watch?v=3IrCnsg35rs&ab_channel=Genevi%C3%A8veGates-Panneton). 
 
 (For an old version quick start, please refer to [this page](https://github.com/DDMAL/Neon/wiki/Quick-Start))
 
