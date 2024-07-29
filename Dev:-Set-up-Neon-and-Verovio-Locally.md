@@ -73,9 +73,9 @@ cd build
 # Moves the needed verovio.js into Neon
 cp verovio-toolkit-wasm.js verovio_new.js
 
-mv verovio_new.js /Users/yinan/Projects/Neon/assets/js/
+mv verovio_new.js $1/assets/js/
 
-cd /Users/yinan/Projects/Neon/assets/js/
+cd $1/assets/js/
 
 rm verovio-toolkit-wasm.js; mv verovio_new.js verovio-toolkit-wasm.js
 
