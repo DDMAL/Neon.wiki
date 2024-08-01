@@ -26,18 +26,18 @@ For verovio to render for Neon, we first need to set `facsimile` with `@type="tr
 /mdiv
   /score
     /section*
-    /pb
-    /sb
-    /section@type="neon-neume-line" (i.e, measure)
-      /staff
-        /layer
-          (staff content)
-    /sb
-    /section@type="neon-neume-line" (i.e, measure)
-      /staff
-        /layer
-          (staff content)
-        ...
+      /pb
+      /sb
+      /section@type="neon-neume-line" (i.e, measure)
+        /staff
+          /layer
+            (staff content)
+      /sb
+      /section@type="neon-neume-line" (i.e, measure)
+        /staff
+          /layer
+            (staff content)
+          ...
 ```
 
 In Neon, we need to manually set each `section` with `@type="neon-neume-line"`. When Verovio loads the file, `section@type="neon-neume-line"` will be a `Measure` object in Verovio.
