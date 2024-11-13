@@ -237,6 +237,8 @@ There are several keyboard shortcuts that make Neon use more efficient. Those ca
 
 `shift`+`number` = Begin Insert for the *nth* option in the selected tab
 
+`g` = group toggle (groups if the selected elements are ungrouped, ungroups if the selected elements are grouped)
+
 ### Other
 
 `s` = Save file
