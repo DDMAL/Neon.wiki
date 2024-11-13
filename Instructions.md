@@ -225,6 +225,8 @@ There are several keyboard shortcuts that make Neon use more efficient. Those ca
 
 `h` = Hide glyphs (Glyph opacity becomes 0)
 
+`Shift`+`t` = Scroll to syllable text
+
 ### Edit
 
 `Ctrl`+`z` or `⌘`+`z` = Undo
