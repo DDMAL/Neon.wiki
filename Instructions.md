@@ -183,7 +183,7 @@ While in edit mode, you can edit text by clicking on it. A box will appear to ty
 
 ### Bounding Boxes
 
-By clicking `Display Text BBoxes` in the display panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. The colour of each syllable matches that of its associated bounding box. 
+By selecting `BBoxes` in the 'Display Options' panel, the bounding boxes for the text of each syllable will appear in the Neon viewer. The colour of each syllable matches that of its associated bounding box. 
 
 While displaying the bounding boxes and in edit mode, you can click the `BBox` button in the Edit Panel. The bounding boxes have many of the same editing features as the neumes and staves. These include:
 
@@ -191,6 +191,8 @@ While displaying the bounding boxes and in edit mode, you can click the `BBox` b
 * Clicking and dragging the bounding box to a new location. This works in exactly the same way as with neumes and staves.
 * Resizing the bounding box. This works in the same way as resizing staves: when you select a bounding box, blue circles will appear surrounding it. Click and drag those blue circles to resize the bounding box.
 * Selecting multiple bounding boxes by clicking at some point in the background and dragging to draw a box around the bounding boxes to select. When selecting multiple bounding boxes you can move them but not resize them.
+
+When selecting the `BBoxes` display option, the 'BBox Circle' slider appears below the main three sliders. This slider allows the user to resize the blue circles around a selected bounding box. If a manuscript is very densely written, or if the script is very small, the blue circles have to be sized down for the text on the folio to be visible.
 
 #### Bounding boxes and grouping/ungrouping
 
