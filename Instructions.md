@@ -241,6 +241,8 @@ There are several keyboard shortcuts that make Neon use more efficient. Those ca
 
 `g` = group toggle (groups if the selected elements are ungrouped, ungroups if the selected elements are grouped)
 
+`Del` or `d` = Delete selected element
+
 ### Other
 
 `s` = Save file
